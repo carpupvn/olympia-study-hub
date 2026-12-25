@@ -145,21 +145,43 @@ function resetFlash() {
   flashOrder=QUESTIONS.filter(q=>subjectFilter==='all'||q.subject===subjectFilter).map(q=>q.id);
   flashIndex=0;flipped=false;
 }
+function flashLabel(q) {
+  return flipped?'Mặt đáp án. '+answerText(q)+'. '+q.explanation+'. Lật về câu hỏi.':
+    'Mặt câu hỏi. '+q.question+' Lật thẻ xem đáp án.';
+}
+function setFlashFace() {
+  flipped=!flipped;
+  const card=$('#flash-card');
+  if(!card){render();return;}
+  const q=questionById.get(flashOrder[flashIndex]);
+  card.classList.toggle('is-flipped',flipped);
+  card.setAttribute('aria-pressed',String(flipped));
+  if(q)card.setAttribute('aria-label',flashLabel(q));
+  const actions=$('#flash-actions'),source=$('#flash-source');
+  if(actions)actions.hidden=!flipped;
+  if(source)source.hidden=!flipped;
+}
 function flashPage() {
   if(!flashOrder.length) resetFlash();
   const q=questionById.get(flashOrder[flashIndex]);
   if(!q) return heading('Flashcard','Chưa có thẻ phù hợp.');
   const s=subject(q.subject);
   const count=flashOrder.filter(id=>known.has(id)).length;
-  return heading('Thẻ ghi nhớ','Lật thẻ để kiểm tra đáp án, rồi tự đánh dấu mức độ ghi nhớ.')+
+  return heading('Thẻ ghi nhớ','Chạm vào thẻ để lật, rồi tự đánh dấu mức độ ghi nhớ.')+
     '<div class="toolbar"><label class="field">Môn học<select id="flash-subject">'+selectSubjects(subjectFilter)+'</select></label>'+
     '<button class="btn btn-ghost" data-action="shuffle">'+icon('rotate')+' Trộn thẻ</button></div>'+
-    bankStatus(subjectFilter)+'<div class="study-layout"><div class="stack"><div class="flash"><span class="tag '+s.color+'">'+s.name+' · '+q.topic+'</span>'+
-    '<p class="question-text">'+escapeHTML(q.question)+'</p>'+
-    (flipped?'<p class="answer-text">'+escapeHTML(answerText(q))+'</p><p class="explanation">'+escapeHTML(q.explanation)+'</p>'+sourceLink(q):
-      '<button class="btn btn-primary" data-action="flip">'+icon('rotate')+' Lật thẻ xem đáp án</button>')+
-    (flipped?'<button class="btn btn-ghost" data-action="flip">Ẩn đáp án</button>':'')+'</div>'+
-    (flipped?'<div class="actions"><button class="btn btn-primary" data-action="known">'+icon('check')+' Đã thuộc</button><button class="btn btn-ghost" data-action="again">Cần ôn lại</button></div>':'')+
+    bankStatus(subjectFilter)+'<div class="study-layout"><div class="stack">'+
+    '<div class="flash-scene"><button type="button" id="flash-card" class="flash-card '+(flipped?'is-flipped':'')+'" data-action="flip" aria-pressed="'+flipped+'" aria-label="'+escapeHTML(flashLabel(q))+'">'+
+    '<span class="flash-card-inner">'+
+      '<span class="flash-face flash-front" aria-hidden="true"><span class="tag '+s.color+'">'+escapeHTML(s.name+' · '+q.topic)+'</span>'+
+      '<span class="question-text">'+escapeHTML(q.question)+'</span><span class="flip-hint">'+icon('rotate')+' Lật thẻ xem đáp án</span></span>'+
+      '<span class="flash-face flash-back" aria-hidden="true"><span class="flip-label">Đáp án</span>'+
+      '<span class="answer-text">'+escapeHTML(answerText(q))+'</span><span class="explanation">'+escapeHTML(q.explanation)+'</span>'+
+      '<span class="flip-hint">'+icon('rotate')+' Lật về câu hỏi</span></span>'+
+    '</span></button></div>'+
+    '<div class="actions flash-actions" id="flash-actions" '+(flipped?'':'hidden')+'><button class="btn btn-primary" data-action="known">'+icon('check')+' Đã thuộc</button>'+
+    '<button class="btn btn-ghost" data-action="again">Cần ôn lại</button></div>'+
+    '<div class="flash-source" id="flash-source" '+(flipped?'':'hidden')+'>'+sourceLink(q)+'</div>'+
     '<div class="actions"><button class="btn btn-ghost" data-action="prev" '+(flashIndex===0?'disabled':'')+'>← Trước</button>'+
     '<span class="muted">'+(flashIndex+1)+' / '+flashOrder.length+'</span>'+
     '<button class="btn btn-ghost" data-action="next-card" '+(flashIndex===flashOrder.length-1?'disabled':'')+'>Sau →</button></div></div>'+
@@ -479,7 +501,7 @@ document.addEventListener('click',e=>{
   }
   switch(el.dataset.action) {
     case 'menu': mobileOpen=!mobileOpen;render();break;
-    case 'flip': flipped=!flipped;render();break;
+    case 'flip': setFlashFace();break;
     case 'shuffle': resetFlash();flashOrder=shuffle(flashOrder);render();break;
     case 'prev': if(flashIndex>0){flashIndex--;flipped=false;render();}break;
     case 'next-card': if(flashIndex<flashOrder.length-1){flashIndex++;flipped=false;render();}break;

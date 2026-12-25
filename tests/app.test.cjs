@@ -46,3 +46,25 @@ test('practice records timeouts and supports reviewing wrong answers',()=>{
   assert.equal(e.run('session.mode'),'review');
   assert.equal(e.run('session.questions.length'),1);
 });
+test('flashcards render two faces and switch without replacing the card',()=>{
+  const e=environment();
+  const html=e.run('resetFlash();flashPage()');
+  assert.match(html,/flash-front/);
+  assert.match(html,/flash-back/);
+  assert.match(html,/aria-pressed="false"/);
+  assert.match(html,/id="flash-actions" hidden/);
+  e.run(`
+    const attributes={},classes=new Set();
+    const card={
+      classList:{toggle:(name,on)=>on?classes.add(name):classes.delete(name)},
+      setAttribute:(name,value)=>attributes[name]=value
+    };
+    const actions={hidden:true},source={hidden:true};
+    const originalQuery=document.querySelector;
+    document.querySelector=s=>s==='#flash-card'?card:s==='#flash-actions'?actions:s==='#flash-source'?source:originalQuery(s);
+    setFlashFace();
+  `);
+  assert.equal(e.run('classes.has("is-flipped") && attributes["aria-pressed"]==="true" && !actions.hidden'),true);
+  e.run('setFlashFace()');
+  assert.equal(e.run('!classes.has("is-flipped") && attributes["aria-pressed"]==="false" && actions.hidden'),true);
+});

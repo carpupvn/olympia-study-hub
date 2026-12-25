@@ -267,3 +267,54 @@ h1,h2,h3,p {margin-top:0}
 @media(prefers-reduced-motion:reduce) {
   *,*:before,*:after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* Thẻ ghi nhớ hai mặt */
+.flash-scene {perspective:1200px;min-width:0}
+.flash-card {
+  display:block;width:100%;padding:0;border:0;background:transparent;
+  text-align:center;border-radius:24px;color:var(--ink);cursor:pointer
+}
+.flash-card-inner {
+  display:grid;transform-style:preserve-3d;
+  transition:transform .62s cubic-bezier(.22,.68,.24,1);
+}
+.flash-card.is-flipped .flash-card-inner {transform:rotateY(180deg)}
+.flash-face {
+  grid-area:1 / 1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:15px;min-height:300px;padding:clamp(20px,3vw,36px);border:1px solid #ccdcca;
+  border-radius:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  box-shadow:0 5px 16px rgba(24,63,47,.08);overflow-wrap:anywhere
+}
+.flash-front {background:linear-gradient(145deg,#fffefa,#eaf2e2)}
+.flash-back {
+  transform:rotateY(180deg);background:linear-gradient(145deg,#19483d,#286650);
+  border-color:#286650;color:#fffdf3
+}
+.flash-face .question-text {font-size:clamp(21px,2.3vw,31px);font-weight:750;letter-spacing:-.035em;line-height:1.35}
+.flash-face .answer-text {font-size:clamp(20px,2vw,28px);font-weight:800;line-height:1.3;color:#f8d691}
+.flash-face .explanation {font-size:15px;line-height:1.55;max-width:65ch;color:#e1eee1}
+.flip-label {font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:#cde2d1}
+.flip-hint {
+  display:inline-flex;align-items:center;gap:7px;border:1px solid #c6d7c2;
+  border-radius:99px;padding:7px 12px;color:#315b42;font-size:12px;font-weight:750
+}
+.flip-hint .ico {width:16px;height:16px}
+.flash-back .flip-hint {border-color:#779e87;color:#e8f2e5}
+.flash-actions[hidden],.flash-source[hidden] {display:none!important}
+.flash-source:empty {display:none}
+.flash-card:focus-visible {outline:3px solid #c08025;outline-offset:4px}
+@media(prefers-reduced-motion:reduce) {
+  .flash-card-inner {transition:none!important}
+}
+
+@keyframes flash-arrive {
+  from {opacity:0;transform:translateY(7px)}
+  to {opacity:1;transform:translateY(0)}
+}
+.flash-scene {animation:flash-arrive .24s ease-out}
+@media(hover:hover) and (pointer:fine) {
+  .flash-card:hover .flash-face {box-shadow:0 9px 22px rgba(24,63,47,.15)}
+}
+@media(prefers-reduced-motion:reduce) {
+  .flash-scene {animation:none!important}
+}
