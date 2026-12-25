@@ -63,7 +63,7 @@ let historyLog = readStore('history',[]);
 if(!Array.isArray(historyLog)) historyLog=[];
 let page='home', subjectFilter='all', librarySubject='history', searchTerm='', flashOrder=[], flashIndex=0, flipped=false;
 let session=null, timerInterval=null, timerState={duration:25*60,remaining:25*60,running:false,deadline:0,mode:25};
-let mobileOpen=false, toastTimeout, libraryLimit=30, studySubject='all', studySearch='';
+let mobileOpen=false, toastTimeout, libraryLimit=30, studySubject='all', studySearch='', lastRenderedPage=null;
 function toast(message) {
   const el=document.createElement('div');el.className='toast';el.setAttribute('role','status');el.textContent=message;
   document.querySelectorAll('.toast').forEach(e=>e.remove());
@@ -74,6 +74,7 @@ function navItem(n) {
   return '<button class="nav-item '+(active?'active':'')+'" data-go="'+n[0]+'" '+(active?'aria-current="page"':'')+'>'+icon(n[2])+n[1]+'</button>';
 }
 function renderShell(content) {
+  const enter=page!==lastRenderedPage;lastRenderedPage=page;
   const current=NAV.find(n=>n[0]===(page==='practice'?'library':page))||NAV[0];
   const total=SUBJECTS.reduce((n,s)=>n+bankCount(s.id),0);
   const pct=Math.min(100,Math.round(known.size/total*100));
@@ -86,7 +87,7 @@ function renderShell(content) {
     '<div class="top-right"><span class="local-badge"><i class="live-dot"></i> Lưu trên thiết bị</span><span class="avatar" aria-label="Hồ sơ học tập">O</span>'+
     '<button class="mobile-menu" data-action="menu" aria-label="Mở menu" aria-expanded="'+mobileOpen+'">'+icon('menu')+'</button></div></header>'+
     (mobileOpen?'<div class="mobile-dropdown"><nav class="nav-list">'+NAV.map(navItem).join('')+'</nav></div>':'')+
-    '<main class="content" id="main-content">'+content+'</main></div>'+
+    '<main class="content '+(enter?'page-enter':'')+'" id="main-content">'+content+'</main></div>'+
     '<nav class="bottom-nav" aria-label="Điều hướng nhanh">'+NAV.slice(0,5).map(n=>'<button class="'+(page===n[0]||(page==='practice'&&n[0]==='library')?'active':'')+'" data-go="'+n[0]+'">'+icon(n[2])+n[1]+'</button>').join('')+'</nav></div>';
 }
 function go(next) {
