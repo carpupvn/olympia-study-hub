@@ -1,0 +1,48 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const vm=require('node:vm');
+const root=path.resolve(__dirname,'..');
+function environment() {
+  const app={innerHTML:''};
+  const storage=new Map();
+  const document={querySelector:s=>s==='#app'?app:null,addEventListener(){},querySelectorAll(){return [];}};
+  const context=vm.createContext({document,location:{hash:''},window:{addEventListener(){},scrollTo(){},confirm(){return true;}},
+    localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},
+    setInterval(){},setTimeout(){},clearTimeout(){},console,Date,Math});
+  for(const f of ['data.js','notes.js','app.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),context,{filename:f});
+  return {run:code=>vm.runInContext(code,context),app,storage};
+}
+test('question bank has valid unique questions and notes',()=>{
+  const e=environment();
+  assert.equal(e.run('QUESTIONS.length'),80);
+  assert.equal(e.run('new Set(QUESTIONS.map(q=>q.id)).size'),80);
+  assert.equal(e.run('QUESTIONS.filter(q=>q.options.length!==4 || new Set(q.options).size!==4 || q.answer<0 || q.answer>3 || !q.explanation || !subject(q.subject)).length'),0);
+  assert.equal(e.run('SUBJECTS.filter(s=>s.id!=="news"&&!NOTES[s.id]?.length).length'),0);
+});
+test('mock completes four rounds and saves results',()=>{
+  const e=environment();
+  e.run('page="mock";createMock("Bạn");');
+  assert.equal(e.run('session.questions.length'),12);
+  for(let i=0;i<12;i++){
+    if(i%3===0)e.run('startRound()');
+    if(i===9)e.run('session.starUsed=true;session.starActive=true');
+    e.run('answerQuestion(session.questions[session.index].answer)');
+    e.run('nextQuestion()');
+  }
+  assert.equal(e.run('session.phase'),'done');
+  assert.equal(e.run('session.answers.length'),12);
+  assert.equal(e.run('session.score'),340);
+  assert.equal(e.run('historyLog.length'),1);
+  assert.ok(e.storage.has('olympia-v1-history'));
+});
+test('practice records timeouts and supports reviewing wrong answers',()=>{
+  const e=environment();
+  e.run('createPractice("history");page="practice";session.deadline=Date.now()-1;updateClocks()');
+  assert.equal(e.run('session.phase'),'feedback');
+  assert.equal(e.run('session.answers[0].choice'),-1);
+  e.run('finishSession();reviewFrom(session.answers)');
+  assert.equal(e.run('session.mode'),'review');
+  assert.equal(e.run('session.questions.length'),1);
+});
