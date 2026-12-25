@@ -6,25 +6,97 @@
 - Hiểu tác động của cung, cầu và lạm phát.
 - Nhận biết vai trò cơ bản của tiền, thuế và tiết kiệm.
 
-## Tóm tắt kiến thức
+## Tư liệu theo chủ đề
 
-### GDP và GNI
+### Chi phí cơ hội
 
-GDP đo giá trị hàng hóa, dịch vụ cuối cùng sản xuất trong lãnh thổ một nền kinh tế. GNI điều chỉnh GDP theo thu nhập sơ cấp ròng từ nước ngoài của các chủ thể cư trú.
+Chi phí cơ hội là giá trị của lựa chọn tốt nhất bị bỏ qua. Nó có thể gồm thời gian hoặc lợi ích khác ngoài tiền.
 
-### Cung và cầu
+Ví dụ: Nếu một giờ ôn sử khiến bạn bỏ một giờ ôn toán có ích nhất, lợi ích ôn toán là chi phí cơ hội.
 
-Trong mô hình thị trường thông thường, cầu tăng khi cung giữ nguyên làm giá và lượng cân bằng tăng. Cung tăng khi cầu giữ nguyên thường làm giá cân bằng giảm.
+Câu hỏi tự kiểm tra: Có phải cộng giá trị mọi phương án bị bỏ qua không?
 
-### Lạm phát
+Gợi ý: Không. Xét phương án thay thế tốt nhất.
 
-Lạm phát là sự tăng lên của mức giá chung theo thời gian. Khi giá tăng, sức mua của một đơn vị tiền giảm. Chỉ số giá tiêu dùng thường được dùng để theo dõi biến động giá.
+### Cung, cầu và giá
 
-### Lựa chọn và phát triển
+Cầu mô tả lượng người mua muốn và có khả năng mua ở các mức giá. Cung mô tả lượng người bán muốn bán. Thay đổi một đường có thể làm đổi cân bằng.
 
-Chi phí cơ hội là giá trị phương án tốt nhất bị bỏ qua. HDI tổng hợp các chiều sức khỏe, giáo dục và mức sống theo thu nhập.
+Ví dụ: Nếu cầu tăng trong khi cung giữ nguyên, giá cân bằng thường tăng trong mô hình cơ bản.
 
-## Câu hỏi tự luyện
+Câu hỏi tự kiểm tra: Nếu cả cung và cầu cùng tăng, giá chắc chắn tăng không?
+
+Gợi ý: Chưa thể kết luận nếu chưa biết mức dịch chuyển của từng đường.
+
+### Lạm phát và sức mua
+
+Lạm phát là mức giá chung tăng theo thời gian. Thu nhập danh nghĩa chưa phản ánh đầy đủ thay đổi sức mua.
+
+Ví dụ: Lương tăng 5% trong khi giá tăng 8% có thể làm lương thực giảm.
+
+Câu hỏi tự kiểm tra: Chỉ số giá tăng từ 100 lên 110 tương ứng mức tăng bao nhiêu?
+
+Gợi ý: 10% so với năm gốc.
+
+### GDP, GNI và phát triển
+
+GDP đo giá trị sản xuất cuối cùng trong lãnh thổ kinh tế. GNI điều chỉnh GDP theo thu nhập sơ cấp ròng từ nước ngoài. HDI xét sức khỏe, giáo dục và thu nhập.
+
+Ví dụ: Một nước có GDP tăng vẫn cần xem phân phối thu nhập và chất lượng sống.
+
+Câu hỏi tự kiểm tra: Vì sao GDP bình quân không mô tả đầy đủ phúc lợi?
+
+Gợi ý: Nó không thể hiện đầy đủ bất bình đẳng, môi trường và nhiều mặt chất lượng sống.
+
+### Thu nhập danh nghĩa và thực
+
+Thu nhập danh nghĩa đo bằng tiền hiện hành. Thu nhập thực điều chỉnh theo mức giá để phản ánh sức mua. Khi giá tăng nhanh hơn thu nhập danh nghĩa, sức mua có thể giảm.
+
+Ví dụ: Lương tăng 10%, giá tăng 5% thì mức tăng thực xấp xỉ 4,76% theo phép chia 1,10 cho 1,05.
+
+Câu hỏi tự kiểm tra: Nếu lương tăng 3% và giá tăng 5%, sức mua thay đổi thế nào?
+
+Gợi ý: Giảm nếu các yếu tố khác không đổi.
+
+Nguồn tham khảo: https://openstax.org/details/books/principles-economics-3e
+
+### GDP và giới hạn đo lường
+
+GDP đo giá trị hàng hóa và dịch vụ cuối cùng sản xuất trong lãnh thổ trong một thời kỳ. GDP bình quân đầu người là GDP chia dân số. Chỉ số này chưa phản ánh đầy đủ phân phối thu nhập hoặc chất lượng môi trường.
+
+Ví dụ: Hai nước có GDP bình quân bằng nhau vẫn có thể có mức bất bình đẳng khác nhau.
+
+Câu hỏi tự kiểm tra: GDP bình quân đầu người có phản ánh đầy đủ bất bình đẳng không?
+
+Gợi ý: Không, cần thêm các thước đo phân phối.
+
+Nguồn tham khảo: https://openstax.org/details/books/principles-economics-3e
+
+### Dịch chuyển cung và cầu
+
+Khi yếu tố ngoài giá làm nhu cầu thay đổi, đường cầu có thể dịch chuyển. Trong mô hình cung dốc lên và cầu dốc xuống, cầu tăng thường làm giá và lượng cân bằng tăng nếu cung giữ nguyên.
+
+Ví dụ: Nhu cầu mua áo mưa tăng vào mùa mưa có thể làm đường cầu dịch phải.
+
+Câu hỏi tự kiểm tra: Giá của chính hàng hóa thay đổi thường gây ra điều gì trên đường cầu cố định?
+
+Gợi ý: Di chuyển dọc theo đường cầu.
+
+Nguồn tham khảo: https://openstax.org/details/books/principles-economics-3e
+
+### Cán cân thương mại hàng hóa
+
+Cán cân thương mại hàng hóa bằng giá trị xuất khẩu hàng hóa trừ nhập khẩu hàng hóa trong cùng kỳ. Kết quả dương là xuất siêu, âm là nhập siêu.
+
+Ví dụ: Xuất khẩu 120 và nhập khẩu 150 cùng đơn vị cho cán cân −30.
+
+Câu hỏi tự kiểm tra: Cán cân −30 biểu thị điều gì?
+
+Gợi ý: Nhập siêu 30 đơn vị.
+
+Nguồn tham khảo: https://openstax.org/details/books/principles-economics-3e
+
+## Câu hỏi mẫu
 
 ### 1. Lạm phát
 

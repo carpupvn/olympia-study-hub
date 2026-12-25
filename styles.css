@@ -222,3 +222,17 @@ h1,h2,h3,p {margin-top:0}
 @media(prefers-reduced-motion:reduce) {
   *,*:before,*:after {scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+.study-notes-grid,.forecast-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.study-note {background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px;line-height:1.55;scroll-margin-top:80px}
+.study-note h3,.forecast-grid h3 {margin:12px 0 7px}
+.study-note p {margin:8px 0}
+.note-example {background:#eef3e6;border-radius:11px;padding:10px 12px}
+.study-note details {border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.study-note summary {cursor:pointer;font-weight:700;color:#315c45}
+.note-links {display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:13px}
+.note-links .chip {font-size:12px;padding:6px 9px}
+.forecast-grid .panel {padding:16px}
+@media(max-width:600px) {
+  .study-notes-grid,.forecast-grid {grid-template-columns:1fr;gap:10px}
+  .study-note {padding:15px}
+}

@@ -1,0 +1,80 @@
+lit|Văn học trung đại|Ai là tác giả Bình Ngô đại cáo?|Nguyễn Trãi|Nguyễn Du|Nguyễn Đình Chiểu|Hồ Xuân Hương|Nguyễn Trãi soạn bài cáo theo lệnh Lê Lợi sau thắng lợi chống Minh.
+lit|Văn học trung đại|Truyện Kiều chủ yếu được viết theo thể thơ nào?|Lục bát|Song thất lục bát|Thất ngôn bát cú|Ngũ ngôn|Truyện Kiều là truyện thơ Nôm viết theo thể lục bát.
+lit|Văn học trung đại|Quốc âm thi tập gắn với tác giả nào?|Nguyễn Trãi|Nguyễn Du|Bà Huyện Thanh Quan|Nguyễn Khuyến|Đây là tập thơ Nôm của Nguyễn Trãi.
+lit|Văn học trung đại|Văn tế nghĩa sĩ Cần Giuộc được viết bởi ai?|Nguyễn Đình Chiểu|Cao Bá Quát|Nguyễn Du|Phan Bội Châu|Tác phẩm của Nguyễn Đình Chiểu tưởng niệm những nghĩa sĩ chống Pháp.
+lit|Văn học hiện đại|Nhân vật ông Hai là nhân vật chính trong truyện ngắn nào?|Làng|Bến quê|Vợ nhặt|Chí Phèo|Làng của Kim Lân khai thác tình yêu làng của người nông dân trong kháng chiến.
+lit|Văn học hiện đại|Vợ nhặt là truyện ngắn của ai?|Kim Lân|Nam Cao|Nguyễn Tuân|Tô Hoài|Kim Lân xây dựng tình huống nhặt vợ trong nạn đói năm 1945.
+lit|Văn học hiện đại|Nhân vật Mị xuất hiện trong tác phẩm nào?|Vợ chồng A Phủ|Làng|Rừng xà nu|Vợ nhặt|Tô Hoài xây dựng nhân vật Mị trong Vợ chồng A Phủ.
+lit|Văn học hiện đại|Ai viết tùy bút Người lái đò Sông Đà?|Nguyễn Tuân|Hoàng Phủ Ngọc Tường|Tô Hoài|Nguyễn Minh Châu|Tùy bút của Nguyễn Tuân khắc họa sông Đà và người lái đò.
+lit|Thể loại|Truyện được kể bằng lời của nhân vật xưng tôi thường dùng ngôi kể nào?|Ngôi thứ nhất|Ngôi thứ hai|Ngôi thứ ba|Không có ngôi kể|Người kể xưng tôi thường là người tham gia hoặc chứng kiến câu chuyện.
+lit|Tu từ|Gọi tiếng suối là tiếng đàn dựa trên nét tương đồng thường là gì?|Ẩn dụ|Hoán dụ|Liệt kê|Đảo ngữ|Ẩn dụ chuyển tên gọi dựa trên sự tương đồng.
+lit|Tu từ|Dùng áo trắng để gợi học sinh trong một ngữ cảnh phù hợp là gì?|Hoán dụ|So sánh|Nói quá|Điệp ngữ|Trang phục có quan hệ gần gũi với đối tượng được nói đến.
+lit|Đọc hiểu|Khi phân tích một nhân vật, bằng chứng nào trực tiếp nhất?|Hành động và lời nói trong tác phẩm|Số trang của cuốn sách|Màu bìa sách|Giá bán của sách|Hành động và lời nói giúp nhận diện tính cách nhân vật.
+art|Di sản Việt Nam|Mỹ Sơn gắn với nền văn hóa nào?|Champa|Đông Sơn|Óc Eo|Sa Huỳnh|Thánh địa Mỹ Sơn là quần thể đền tháp của Champa.
+art|Di sản Việt Nam|Hội An nổi bật trong lịch sử với vai trò nào?|Thương cảng cổ|Kinh đô nhà Hồ|Trung tâm khai khoáng|Căn cứ của nhà Đinh|Hội An từng là thương cảng giao thương của nhiều cộng đồng.
+art|Di sản Việt Nam|Nhã nhạc gắn với không gian biểu diễn nào?|Cung đình Việt Nam|Sân vận động hiện đại|Lễ hội đường phố châu Âu|Nhà hát opera Ý|Nhã nhạc gồm các hình thức âm nhạc và múa từng được trình diễn tại cung đình.
+art|Hội họa|Bình phong Thiếu nữ trong vườn là tác phẩm sơn mài của ai?|Nguyễn Gia Trí|Tô Ngọc Vân|Bùi Xuân Phái|Nguyễn Sáng|Nguyễn Gia Trí là họa sĩ tiêu biểu của nghệ thuật sơn mài Việt Nam.
+art|Hội họa|Tranh Phố Phái thường gắn với họa sĩ nào?|Bùi Xuân Phái|Mai Trung Thứ|Lê Phổ|Nguyễn Tư Nghiêm|Bùi Xuân Phái nổi tiếng với những bức tranh phố cổ Hà Nội.
+art|Âm nhạc|Nhạc cụ nào thuộc họ dây kéo?|Violin|Flute|Trumpet|Clarinet|Violin thường được chơi bằng cách kéo vĩ trên dây.
+art|Âm nhạc|Trong dàn nhạc, kèn flute thuộc nhóm nào?|Bộ gỗ|Bộ đồng|Bộ dây|Bộ gõ|Flute được xếp vào bộ gỗ theo cách tạo âm và truyền thống phân loại.
+art|Kiến trúc|Vòm cuốn là cấu trúc thường tạo không gian có dạng nào?|Cong qua một nhịp|Chỉ gồm các cột rời|Hoàn toàn bằng dây treo|Không có điểm tựa|Vòm truyền tải trọng qua các bộ phận cong về điểm tựa.
+art|Sân khấu|Rối nước truyền thống Việt Nam biểu diễn chủ yếu trên môi trường nào?|Mặt nước|Sân băng|Sàn gỗ khô|Bãi cát|Nghệ nhân điều khiển con rối trên mặt nước.
+art|Mỹ thuật|Kỹ thuật in khắc gỗ sử dụng gì làm bản in?|Mặt gỗ đã khắc|Tấm kính trong|Lưới kim loại rung|Vải dệt không nhuộm|Bản gỗ được khắc và nhận mực ở các phần in.
+art|Di sản Việt Nam|Quan họ gắn nổi bật với vùng văn hóa nào?|Kinh Bắc|Tây Nguyên|Nam Bộ|Tây Bắc|Dân ca quan họ gắn với vùng Kinh Bắc, nhất là Bắc Ninh và Bắc Giang theo địa danh truyền thống.
+art|Di sản Việt Nam|Đờn ca tài tử gắn với vùng nào của Việt Nam?|Nam Bộ|Tây Bắc|Đồng bằng sông Hồng|Đông Bắc|Đờn ca tài tử là nghệ thuật trình diễn phổ biến ở Nam Bộ.
+geo|Bản đồ|Ở tỉ lệ 1:50.000, 2 cm trên bản đồ ứng với bao nhiêu?|1 km|100 m|10 km|100 km|2 × 50.000 cm bằng 1 km.
+geo|Bản đồ|Các đường nối hai cực trên quả địa cầu gọi là gì?|Kinh tuyến|Vĩ tuyến|Đường đồng mức|Đường đẳng nhiệt|Kinh tuyến nối hai cực địa lý.
+geo|Khí hậu|Vì sao sườn khuất gió có thể khô hơn sườn đón gió?|Không khí hạ xuống và ấm lên sau khi vượt núi|Không khí luôn lạnh đi khi hạ xuống|Núi chặn hoàn toàn ánh sáng|Nước biển biến thành đá|Hiệu ứng khuất gió có thể làm giảm độ ẩm tương đối ở phía sườn xuống.
+geo|Sông ngòi|Nơi sông đổ vào biển hoặc hồ gọi là gì?|Cửa sông|Thượng lưu|Đường phân thủy|Nguồn nước ngầm|Cửa sông nằm ở đoạn cuối của dòng sông.
+geo|Địa hình|Địa hình karst thường hình thành do quá trình nào?|Hòa tan đá dễ hòa tan như đá vôi|Băng đóng trên mặt hồ|Cát kết dính nhờ gió|Đất bị cày xới|Nước có thể hòa tan đá vôi và tạo hang động karst.
+geo|Khí hậu|Khi đi từ xích đạo về cực, góc chiếu trung bình của tia nắng thường thế nào?|Giảm|Tăng|Luôn bằng 90 độ|Không đổi|Vĩ độ cao thường nhận tia nắng nghiêng hơn.
+geo|Đại dương|Eo biển là dạng địa hình nào?|Dải nước hẹp nối hai vùng biển|Dãy núi giữa hai cao nguyên|Hồ nằm trong miệng núi lửa|Đảo nằm giữa sông|Eo biển nối các vùng nước lớn và ngăn cách các vùng đất.
+geo|Dân cư|Mật độ dân số được tính bằng cách nào?|Dân số chia diện tích|Diện tích chia dân số|Số sinh trừ số tử|Số nhập cư cộng số xuất cư|Mật độ dân số thường biểu thị bằng người trên một km².
+geo|Khí hậu Việt Nam|Dãy Bạch Mã có vai trò nổi bật nào?|Góp phần phân hóa khí hậu Bắc và Nam|Là nơi bắt nguồn của sông Hồng|Ngăn mọi loại gió biển|Là đồng bằng lớn nhất cả nước|Địa hình Bạch Mã góp phần tạo ranh giới khí hậu giữa hai miền.
+geo|Thủy văn|Lưu vực sông là gì?|Vùng đất cung cấp nước cho một hệ thống sông|Chỉ phần nước chảy trong lòng sông|Vùng biển ngoài khơi cửa sông|Một con đập ngăn nước|Nước trong lưu vực thoát về hệ thống sông tương ứng.
+geo|Bản đồ|Đường đồng mức gần nhau trên bản đồ địa hình thường cho biết gì?|Sườn dốc hơn|Sườn thoải hơn|Độ cao bằng 0|Khu vực luôn là biển|Khoảng cách ngang nhỏ giữa các đường cùng chênh cao thể hiện độ dốc lớn.
+geo|Trái Đất|Chuyển động tự quay của Trái Đất gây ra hiện tượng chủ yếu nào?|Luân phiên ngày đêm|Hình thành các mùa do trục nghiêng|Sự ra đời của Mặt Trăng|Sự dịch chuyển lục địa|Trái Đất tự quay làm các nơi lần lượt hướng về và khuất khỏi Mặt Trời.
+econ|Cung cầu|Nếu cầu tăng còn cung giữ nguyên, giá cân bằng trong mô hình thông thường sẽ thế nào?|Tăng|Giảm|Luôn bằng không|Không thể thay đổi|Đường cầu dịch phải, với cung dốc lên, làm giá cân bằng tăng.
+econ|Chi phí cơ hội|Khi chọn một phương án, chi phí cơ hội là gì?|Giá trị phương án thay thế tốt nhất bị bỏ qua|Tổng tất cả các phương án|Chỉ số tiền đã trả bằng tiền mặt|Doanh thu trừ chi phí|Chi phí cơ hội phản ánh lợi ích tốt nhất bị từ bỏ.
+econ|Lạm phát|Giá cả chung tăng khiến sức mua của một đồng tiền thường thế nào?|Giảm|Tăng|Luôn gấp đôi|Không đổi theo định nghĩa|Lạm phát làm giảm lượng hàng hóa mua được bằng cùng một số tiền.
+econ|GDP|GDP đo giá trị gì trong một khoảng thời gian?|Hàng hóa và dịch vụ cuối cùng sản xuất trong lãnh thổ|Mọi tài sản của công dân ở mọi nơi|Chỉ hàng hóa nhập khẩu|Tổng tiền mặt lưu hành|GDP tính sản lượng cuối cùng được tạo ra trong lãnh thổ kinh tế.
+econ|GNI|GNI khác GDP chủ yếu do tính thêm đại lượng nào?|Thu nhập sơ cấp ròng từ nước ngoài|Tổng thuế gián thu|Tổng nhập khẩu|Dân số thành thị|GNI bằng GDP cộng thu nhập sơ cấp ròng từ nước ngoài.
+econ|Thị trường|Giá trần thấp hơn giá cân bằng có thể gây ra điều gì?|Thiếu hụt hàng hóa|Dư thừa hàng hóa theo mô hình cơ bản|Cầu bằng không|Cung luôn vô hạn|Ở giá thấp hơn cân bằng, lượng cầu thường vượt lượng cung.
+econ|Thị trường|Giá sàn cao hơn giá cân bằng có thể gây ra điều gì?|Dư thừa hàng hóa|Thiếu hụt hàng hóa theo mô hình cơ bản|Cầu luôn tăng vô hạn|Không có người bán|Ở mức giá cao hơn cân bằng, lượng cung thường vượt lượng cầu.
+econ|Tiền tệ|Ngân hàng trung ương thường có vai trò nào?|Thực thi chính sách tiền tệ|Trực tiếp bán lẻ mọi hàng hóa|Ấn định giá mọi sản phẩm|Quản lý mọi doanh nghiệp tư nhân|Ngân hàng trung ương thực hiện các nhiệm vụ tiền tệ theo pháp luật từng nước.
+econ|Chỉ số giá|Giỏ hàng tăng từ 100 lên 108, mức tăng giá là bao nhiêu?|8%|108%|18%|0,8%|Mức tăng là (108 − 100)/100 × 100 = 8%.
+econ|Phát triển|HDI kết hợp sức khỏe, giáo dục và yếu tố nào?|Mức sống qua thu nhập bình quân|Diện tích lãnh thổ|Số lượng cảng biển|Tổng lượng xuất khẩu|UNDP dùng thu nhập quốc dân bình quân để phản ánh mức sống.
+econ|Ngoại thương|Một nước có xuất khẩu 120 và nhập khẩu 100 cùng đơn vị. Cán cân hàng hóa là bao nhiêu?|Thặng dư 20|Thâm hụt 20|Thặng dư 220|Cân bằng 0|Cán cân hàng hóa bằng xuất khẩu trừ nhập khẩu.
+econ|Sản xuất|Chi phí cố định trong ngắn hạn thường có đặc điểm gì?|Không đổi theo sản lượng trong phạm vi xét|Tăng đúng theo mỗi sản phẩm|Luôn bằng doanh thu|Chỉ xuất hiện khi bán hết hàng|Chi phí cố định không phụ thuộc sản lượng trong phạm vi và thời gian xét.
+soc|Dân số|Tăng tự nhiên của dân số được xác định từ những đại lượng nào?|Số sinh và số tử|Số đến và số đi|Diện tích và dân số|Số trường và số lớp|Gia tăng tự nhiên bằng số sinh trừ số tử.
+soc|Dân số|Di cư thuần của một địa phương bằng gì?|Số người đến trừ số người đi|Số sinh trừ số tử|Số người đi cộng số người đến|Dân số chia diện tích|Di cư thuần phản ánh chênh lệch giữa nhập cư và xuất cư.
+soc|Khảo sát|Mẫu khảo sát có tính đại diện cần phản ánh điều gì?|Các đặc điểm liên quan của tổng thể|Chỉ ý kiến của người phỏng vấn|Chỉ nhóm có sẵn trên mạng|Mọi câu trả lời phải giống nhau|Mẫu đại diện giúp giảm sai lệch khi suy rộng kết quả.
+soc|Khảo sát|Hỏi chỉ những người thích một môn học để đánh giá cả trường dễ gây gì?|Sai lệch chọn mẫu|Tăng dân số tự nhiên|Sai số làm tròn duy nhất|Tăng tỉ lệ sinh|Nhóm được hỏi có thể khác với toàn bộ học sinh.
+soc|Giáo dục|Tỉ lệ biết chữ phản ánh điều gì?|Tỉ phần người thuộc nhóm xét có khả năng đọc viết theo định nghĩa thống kê|Số sách bán ra|Số trường đại học|Tổng số tiết học|Cần biết độ tuổi và định nghĩa biết chữ khi so sánh.
+soc|Y tế|Tiêm chủng cộng đồng góp phần làm gì?|Giảm nguy cơ lây truyền của một số bệnh|Thay thế mọi hình thức chăm sóc|Chữa mọi bệnh ngay lập tức|Làm tăng mọi loại bệnh|Tiêm chủng giúp tạo miễn dịch và giảm nguy cơ mắc bệnh mục tiêu.
+soc|Phát triển bền vững|SDG 6 tập trung vào lĩnh vực nào?|Nước sạch và vệ sinh|Giáo dục chất lượng|Năng lượng sạch|Bình đẳng giới|Mục tiêu 6 hướng tới bảo đảm nước sạch và vệ sinh.
+soc|Phát triển bền vững|SDG 4 đề cập đến nội dung nào?|Giáo dục có chất lượng|Nước sạch và vệ sinh|Hành động khí hậu|Năng lượng sạch|Mục tiêu 4 hướng tới giáo dục công bằng và chất lượng.
+soc|Dữ liệu|Trung vị của 1, 2, 3, 4, 20 là bao nhiêu?|3|6|4|20|Trung vị là giá trị ở giữa dãy đã sắp xếp.
+soc|Dữ liệu|Từ 40% lên 50% là tăng bao nhiêu điểm phần trăm?|10|25|50|90|Chênh lệch hai tỉ lệ là 10 điểm phần trăm.
+soc|Đô thị hóa|Tỉ lệ dân đô thị được tính bằng gì?|Dân số đô thị chia tổng dân số|Diện tích đô thị chia diện tích cả nước|Số thành phố chia số tỉnh|Dân số nông thôn chia diện tích|Tỉ lệ đô thị hóa theo dân số là phần dân cư sống ở đô thị.
+soc|Phát triển|Chỉ số HDI của UNDP tổng hợp mấy chiều cơ bản?|3|2|4|5|HDI tổng hợp sức khỏe, giáo dục và mức sống.
+math|Đại số|Nếu x² = 9 trong tập số thực, nghiệm là gì?|x = 3 hoặc x = −3|Chỉ x = 3|Chỉ x = −3|x = 9|Cả 3 và −3 khi bình phương đều bằng 9.
+math|Đại số|Với a khác 0, biệt thức của ax² + bx + c = 0 là gì?|b² − 4ac|b² + 4ac|2a − c|a² − bc|Biệt thức thường ký hiệu Δ = b² − 4ac.
+math|Hình học|Tổng các góc trong một tam giác Euclid bằng bao nhiêu?|180°|90°|270°|360°|Tổng ba góc trong tam giác bằng 180° trong hình học Euclid.
+math|Xác suất|Tung một đồng xu cân đối một lần, xác suất mặt ngửa là bao nhiêu?|1/2|1/4|1/3|1|Hai mặt được giả thiết có xác suất bằng nhau.
+math|Hàm số|Hàm y = 2x + 1 có hệ số góc bao nhiêu?|2|1|−2|0|Hệ số của x trong dạng y = ax + b là hệ số góc a.
+math|Số học|Số nguyên tố nào sau đây lớn hơn 10?|13|12|15|21|13 chỉ có hai ước dương là 1 và 13.
+math|Đại số|Nếu log cơ số 10 của 100 bằng x thì x bằng bao nhiêu?|2|10|100|1|10² = 100 nên log cơ số 10 của 100 bằng 2.
+math|Hình học|Tam giác vuông có hai cạnh góc vuông 5 và 12. Cạnh huyền dài bao nhiêu?|13|17|12|10|Theo định lý Pythagore, cạnh huyền bằng căn của 25 + 144.
+math|Xác suất|Chọn một số đều nhau từ 1 đến 6. Xác suất chọn số chẵn là bao nhiêu?|1/2|1/3|2/3|1/6|Có ba số chẵn trong sáu số.
+math|Đại số|Đạo hàm của x² theo x là gì?|2x|x|x³/3|2|Áp dụng quy tắc đạo hàm lũy thừa.
+science|Sinh học|Bào quan nào thường tạo phần lớn ATP trong hô hấp hiếu khí của tế bào nhân thực?|Ti thể|Lục lạp|Ribosome|Bộ máy Golgi|Ti thể là nơi diễn ra nhiều bước của hô hấp hiếu khí.
+science|Hóa học|Một nguyên tố được xác định bởi số hạt nào trong hạt nhân?|Proton|Neutron|Electron ở lớp ngoài|Phân tử|Số proton là số hiệu nguyên tử.
+science|Vật lý|Đơn vị SI của năng lượng là gì?|Joule|Newton|Pascal|Ampere|Joule là đơn vị đo năng lượng và công.
+science|Sinh học|Trao đổi khí ở phổi người diễn ra chủ yếu tại đâu?|Phế nang|Khí quản|Thanh quản|Cơ hoành|Thành phế nang mỏng hỗ trợ khuếch tán khí.
+science|Hóa học|Dung dịch có pH dưới 7 ở 25°C thường có tính gì?|Axit|Bazơ|Trung tính|Luôn là muối rắn|Ở 25°C, pH dưới 7 biểu thị môi trường axit.
+science|Vật lý|Trong chân không, ánh sáng và âm thanh khác nhau thế nào?|Ánh sáng truyền được, âm thanh không truyền được|Cả hai luôn truyền được|Chỉ âm thanh truyền được|Cả hai đều không truyền được|Âm thanh cần môi trường vật chất, còn ánh sáng là sóng điện từ.
+science|Trái Đất|Nguyên nhân chính của các mùa trên Trái Đất là gì?|Trục nghiêng kết hợp với chuyển động quanh Mặt Trời|Khoảng cách đến Mặt Trăng|Sự tự quay đơn thuần|Số lượng núi lửa|Độ nghiêng trục làm thay đổi góc chiếu và độ dài ngày theo mùa.
+science|Sinh học|Trong DNA mạch kép, adenine thường bắt cặp với base nào?|Thymine|Uracil|Guanine|Cytosine|Trong DNA, A bắt cặp với T và G bắt cặp với C.
+science|Hóa học|Phản ứng tỏa nhiệt là phản ứng thế nào?|Giải phóng nhiệt ra môi trường|Luôn hấp thụ nhiệt|Không thể xảy ra trong nước|Luôn tạo khí|Phản ứng tỏa nhiệt truyền nhiệt ra môi trường.
+science|Vật lý|Hai điện trở mắc song song có đại lượng nào bằng nhau trên mỗi nhánh?|Hiệu điện thế|Cường độ dòng điện trong mọi trường hợp|Điện trở|Công suất|Các nhánh song song nối cùng hai điểm nên có cùng hiệu điện thế.

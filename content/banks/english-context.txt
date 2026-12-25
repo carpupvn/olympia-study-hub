@@ -1,0 +1,80 @@
+Mạo từ|Which phrase correctly uses an article before MBA student?|an MBA student|a MBA student|an university student|a hour|MBA begins with the vowel sound /em/, so use an.
+Mạo từ|She plays ___ violin in the school orchestra.|the|a|an|some|We normally use the with the name of a musical instrument.
+Mạo từ|We visited ___ Lake Baikal during our trip.|no article|the|a|an|Most individual lakes take no article before the name.
+Mạo từ|He is ___ honest person.|an|a|the|no article|Honest begins with a vowel sound because h is silent.
+Mạo từ|It was ___ useful explanation.|a|an|no article|some|Useful begins with the consonant sound /j/.
+Mạo từ|They travelled across ___ Pacific Ocean.|the|a|an|no article|Names of oceans normally take the.
+Mạo từ|She goes to ___ school every weekday as a pupil.|no article|the only|an|a|Go to school without an article describes attending school.
+Mạo từ|I saw a dog. ___ dog was sleeping.|The|A different|An|Some|The identifies the dog already mentioned.
+Điều kiện|If you heat ice above its melting point, it ___ .|melts|would melt|had melted|would have melted|The zero conditional uses present forms for general facts.
+Điều kiện|If it rains tomorrow, we ___ at home.|will stay|would have stayed|had stayed|stayed|The first conditional commonly uses present simple after if and will in the result.
+Điều kiện|If I had more free time now, I ___ another language.|would learn|will learn|had learned|will have learned|The second conditional describes an imagined present situation.
+Điều kiện|If she had left earlier, she ___ the train.|would have caught|will catch|would catch|catches|The third conditional uses would have plus a past participle for an unreal past result.
+Điều kiện|Unless you hurry, you ___ the bus.|will miss|would have missed|had missed|missed|Unless means if you do not in this context.
+Điều kiện|Choose the meaning of If I were you, I would check the map.|The speaker is giving advice.|The speaker is describing a past fact.|The speaker is making a promise.|The speaker is asking for directions.|If I were you is a common way to introduce advice.
+Điều kiện|If they had saved the file, they ___ it now.|would still have|will still have|had still|are still having|This mixed conditional connects an unreal past action with a present result.
+Điều kiện|If water reaches 0°C at standard pressure, it usually ___ .|freezes|would freeze|had frozen|would have frozen|The zero conditional can express general scientific observations.
+Mệnh đề quan hệ|The woman ___ helped us is a doctor.|who|which|where|whose|Who refers to a person as the subject of the relative clause.
+Mệnh đề quan hệ|The book ___ cover is blue belongs to Lan.|whose|who|which|where|Whose shows possession.
+Mệnh đề quan hệ|This is the café ___ we first met.|where|whose|which person|who|Where introduces a place clause.
+Mệnh đề quan hệ|My uncle, ___ lives in Hue, is visiting us.|who|that|where|what|A non-defining relative clause about a person uses who.
+Mệnh đề quan hệ|The town, ___ is near the coast, attracts visitors.|which|that|who|whose|Which can introduce a non-defining clause about a place.
+Mệnh đề quan hệ|The book that I borrowed ___ on the desk.|is|are|am|be|The subject book is singular.
+Mệnh đề quan hệ|Choose the sentence with a non-defining relative clause.|Mai, who is a teacher, lives here.|The student who won smiled.|The book that I read was short.|The place where we met is closed.|The commas set off extra information about Mai.
+Mệnh đề quan hệ|The day ___ we arrived was sunny.|when|whose|who|whom|When can introduce a relative clause referring to a time.
+Câu bị động|The bridge ___ in 2010.|was built|is building|has build|built by|Past simple passive uses was or were plus the past participle.
+Câu bị động|The letters ___ every morning.|are delivered|is delivering|was delivered|has delivered|The plural subject takes are delivered in the present passive.
+Câu bị động|The room must ___ before the meeting.|be cleaned|cleaning|be clean by|to clean|A modal passive uses modal + be + past participle.
+Câu bị động|The results have already ___ .|been announced|announced by|be announcing|being announce|Present perfect passive uses have or has been plus the past participle.
+Câu bị động|Choose the active sentence equivalent to The cake was made by Hoa.|Hoa made the cake.|Hoa was making by the cake.|The cake made Hoa.|Hoa has been made by the cake.|The agent in the by phrase becomes the active subject.
+Câu bị động|English ___ in many countries.|is spoken|speaks|is speaking|has speak|The language receives the action, so the passive form is appropriate.
+Câu bị động|The road is being repaired means the repair is ___ .|in progress|finished yesterday|planned for next year only|a repeated habit only|The present continuous passive describes an ongoing action.
+Câu bị động|The keys should ___ to the office.|be returned|returned|returning|have return|Should is followed by be plus a past participle in the passive.
+Lời nói gián tiếp|Yesterday she said, I am tired. In reported speech, with backshift, she said she ___ tired.|was|are|will be|have been|Am commonly shifts to was after a past reporting verb.
+Lời nói gián tiếp|He asked me where I ___ .|lived|did I live|do I live|am I living|An embedded question normally uses statement word order.
+Lời nói gián tiếp|She told me ___ the door.|to close|close to|closing|closed to|Tell + object + to-infinitive reports an instruction.
+Lời nói gián tiếp|He said he ___ the work the day before.|had finished|has finish|will finish tomorrow|is finishing now|Past perfect can show an earlier completed action in reported speech.
+Lời nói gián tiếp|They asked whether we ___ ready.|were|were we|are we|be|Reported yes/no questions can use whether with statement word order.
+Lời nói gián tiếp|She asked me not ___ late.|to be|be|being|was|The pattern is ask + object + not + to-infinitive.
+Lời nói gián tiếp|Choose the correct reporting verb pattern.|He suggested taking a break.|He suggested to take a break.|He suggested us take a break to.|He suggested that taking a break.|Suggest can be followed by an -ing form.
+Lời nói gián tiếp|On Monday he said he would arrive ___ day.|the next|yesterday|the previous|last|The next day can report tomorrow from a later time.
+Danh động từ|She enjoys ___ books.|reading|to read|read|reads|Enjoy is followed by an -ing form.
+Danh động từ|They decided ___ early.|to leave|leaving|leave to|left|Decide is followed by a to-infinitive.
+Danh động từ|Please remember ___ the door before you leave.|to lock|lock|locked|to locking|Remember to do something means not forgetting a required action.
+Danh động từ|I remember ___ that museum as a child.|visiting|to visit tomorrow|visit to|visited to|Remember + -ing can refer to a memory of a past experience.
+Danh động từ|Would you mind ___ the window?|opening|to open|open to|opened|Would you mind is followed by an -ing form.
+Danh động từ|He avoided ___ a mistake by checking the figures.|making|to make|make to|made|Avoid is followed by an -ing form.
+Danh động từ|We hope ___ the competition.|to win|winning|win to|won|Hope can be followed by a to-infinitive.
+Danh động từ|The teacher let us ___ the library early.|leave|to leave|leaving to|left|Let + object takes a bare infinitive.
+Giới từ|She is responsible ___ organising the meeting.|for|to|at|on|The usual pattern is responsible for.
+Giới từ|We arrived ___ the airport at noon.|at|in|on|to|Arrive at is used for a specific place such as an airport.
+Giới từ|They arrived ___ Vietnam on Tuesday.|in|at|on|to|Arrive in is used for countries and cities.
+Giới từ|He has worked here ___ three years.|for|since|at|from|For introduces a duration.
+Giới từ|The exam starts ___ 8 a.m.|at|in|on|since|At is used for a clock time.
+Giới từ|The class meets ___ Monday morning.|on|at|in|for|Use on with a particular day and part of the day.
+Giới từ|The team succeeded ___ solving the problem.|in|at|on|to|Succeed in is followed by an -ing form.
+Giới từ|She prefers tea ___ coffee.|to|than|with|against|The pattern is prefer A to B.
+Từ vựng|Which word is closest in meaning to reluctant?|unwilling|excited|certain|generous|Reluctant describes someone unwilling or hesitant to do something.
+Từ vựng|Which word is opposite in meaning to scarce?|abundant|rare|limited|unusual|Scarce means in short supply; abundant means plentiful.
+Từ vựng|A person who gives to others freely is described as ___ .|generous|narrow|silent|ordinary|Generous means willing to give or share.
+Từ vựng|Which word best completes: The scientist repeated the test to ___ the result?|verify|borrow|prevent from|admire|Verify means check that something is true or accurate.
+Từ vựng|The word habitat refers to ___ .|the natural home of an organism|a type of measuring unit|a scientific instrument|a period of time|A habitat is the environment in which an organism lives.
+Từ vựng|Which word means able to recover quickly after difficulty?|resilient|fragile|ancient|distant|Resilient describes the ability to recover or adapt.
+Từ vựng|A consequence is ___ .|a result of an action|a question without an answer|a kind of agreement|a person in charge|A consequence is an effect or result.
+Từ vựng|Which word is closest in meaning to approximate?|roughly estimated|completely exact|never changing|very distant|Approximate means close to a value but not exact.
+Đọc hiểu|Text: The library extended its hours during exams. Students could study until 10 p.m. Why were the hours extended?|To give students more study time.|To reduce the number of books.|To close the library permanently.|To move the exams.|The text links the longer opening hours to exam study.
+Đọc hiểu|Text: The trail was closed after heavy rain made the slope unstable. What caused the closure?|An unstable slope after rain.|A shortage of visitors.|A planned festival.|A broken clock.|The rain made the slope unstable.
+Đọc hiểu|Text: Linh took the earlier train because the later one was delayed. Which train did Linh take?|The earlier train.|The delayed train.|The last train.|No train.|The sentence states that Linh took the earlier train.
+Đọc hiểu|Text: The museum entry is free on Sundays. On which day is entry stated to be free?|Sunday|Monday|Friday|Saturday|The notice specifically names Sundays.
+Đọc hiểu|Text: A seedling near the window grew faster than one in the shade. What differed in their locations?|The amount of light.|The type of container is stated.|The age is stated.|The soil temperature is stated.|The locations suggest a difference in light exposure.
+Đọc hiểu|Text: The notice said the meeting had been postponed to Friday. What happened to the meeting?|It was moved to a later time.|It was definitely cancelled.|It started early.|It ended on Thursday.|Postponed means moved to a later time.
+Đọc hiểu|Text: Minh borrowed a book and returned it the next day. What does returned it mean here?|Gave it back.|Bought another copy.|Lost it.|Read it aloud.|Returning a borrowed item means giving it back.
+Đọc hiểu|Text: The shop is closed on Tuesdays except during July. What can be inferred about a Tuesday in August?|The shop is closed.|The shop is always open.|The shop is open only in August.|The shop closes every day in July.|The exception applies only in July.
+Liên từ|Although it was raining, they ___ playing.|kept|keep to|kept to be|keeping|Keep + -ing means continue doing something.
+Liên từ|Take an umbrella ___ it might rain.|because|although|unless|despite|Because introduces the reason for taking an umbrella.
+Liên từ|___ the cold weather, they went for a walk.|Despite|Although|Because|Since|Despite can be followed by a noun phrase.
+Liên từ|Wait here ___ I come back.|until|despite|because of|during|Until introduces the time at which waiting ends.
+Liên từ|She studied hard, ___ she passed the exam.|so|although|despite|unless|So introduces a result.
+Liên từ|He is taller ___ his brother.|than|then|as|to|Comparatives commonly use than.
+Liên từ|This route is not as long ___ the other one.|as|than|to|that|The equality comparison uses as + adjective + as.
+Liên từ|Neither the teacher nor the students ___ late yesterday.|were|was be|is|be|With neither ... nor, agreement often follows the nearer subject, students.

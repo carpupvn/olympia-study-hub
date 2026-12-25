@@ -6,25 +6,97 @@
 - Ôn các khái niệm dân số và an sinh xã hội.
 - Liên hệ giáo dục, y tế và mức sống với phát triển con người.
 
-## Tóm tắt kiến thức
+## Tư liệu theo chủ đề
 
-### Dân số
+### Các chỉ số dân số
 
-Tỷ suất sinh thô là số trẻ sinh sống trên 1.000 dân trung bình trong một năm. Mật độ dân số bằng dân số chia diện tích. Tăng tự nhiên phụ thuộc chênh lệch sinh và tử.
+Mật độ bằng dân số chia diện tích. Tăng tự nhiên bằng số sinh trừ số tử. Di cư thuần là số đến trừ số đi.
 
-### An sinh xã hội
+Ví dụ: Một vùng có 10.000 dân trên 50 km² có mật độ 200 người/km².
 
-Bảo hiểm y tế giúp chia sẻ chi phí khám chữa bệnh. Bảo hiểm thất nghiệp hỗ trợ người tham gia đủ điều kiện khi mất việc, cùng các biện pháp hỗ trợ tìm việc theo quy định.
+Câu hỏi tự kiểm tra: Dân số có thể giảm dù số sinh lớn hơn số tử không?
 
-### Công dân và pháp luật
+Gợi ý: Có, nếu di cư thuần âm đủ lớn.
 
-Hiến pháp là văn bản có hiệu lực pháp lý cao nhất ở Việt Nam. Quyền và nghĩa vụ công dân được xác định trong Hiến pháp và pháp luật.
+### Giáo dục và phát triển con người
 
-### Hợp tác quốc tế
+Tiếp cận giáo dục, sức khỏe và mức sống là các chiều quan trọng của phát triển con người. Một chỉ số trung bình có thể che khuất khác biệt giữa các nhóm.
 
-UNESCO hoạt động trong giáo dục, khoa học và văn hóa. Danh mục Di sản thế giới giúp nhận diện các di sản có giá trị nổi bật toàn cầu.
+Ví dụ: Hai địa phương có mức thu nhập gần nhau nhưng khả năng tiếp cận trường học khác nhau.
 
-## Câu hỏi tự luyện
+Câu hỏi tự kiểm tra: Nên xem thêm gì ngoài tỷ lệ đi học chung?
+
+Gợi ý: Có thể xem chênh lệch theo vùng, nhóm tuổi và điều kiện kinh tế.
+
+### Công dân và thể chế
+
+Quyền và nghĩa vụ được quy định trong hệ thống pháp luật. Hiến pháp là luật cơ bản có hiệu lực pháp lý cao nhất ở Việt Nam.
+
+Ví dụ: Khi đọc một văn bản, cần xác định cơ quan ban hành và thời điểm có hiệu lực.
+
+Câu hỏi tự kiểm tra: Vì sao cần kiểm tra ngày hiệu lực của văn bản?
+
+Gợi ý: Quy định có thể thay đổi, được sửa đổi hoặc hết hiệu lực theo thời gian.
+
+### Di sản và cộng đồng
+
+Bảo tồn di sản liên quan tới cộng đồng, môi trường và sinh kế. UNESCO phân biệt danh mục di sản thế giới với các danh sách di sản phi vật thể.
+
+Ví dụ: Tràng An được ghi danh là di sản thế giới hỗn hợp văn hóa và thiên nhiên.
+
+Câu hỏi tự kiểm tra: Vì sao quản lý lượng khách có thể giúp bảo tồn?
+
+Gợi ý: Giảm áp lực lên cảnh quan và hỗ trợ duy trì giá trị của địa điểm.
+
+### Đọc kết quả khảo sát
+
+Một khảo sát cần xác định tổng thể, cách chọn mẫu và câu hỏi. Mẫu thuận tiện có thể bỏ sót các nhóm quan trọng. Khi so sánh tỉ lệ, hãy xem cỡ mẫu và thời điểm thu thập.
+
+Ví dụ: Khảo sát chỉ học sinh trong câu lạc bộ toán khó đại diện cho toàn trường về sở thích môn học.
+
+Câu hỏi tự kiểm tra: Vì sao cần xem cách chọn mẫu?
+
+Gợi ý: Để đánh giá mức độ đại diện và nguy cơ sai lệch.
+
+Nguồn tham khảo: https://sdgs.un.org/goals
+
+### Ba chiều của HDI
+
+Chỉ số phát triển con người của UNDP tổng hợp sức khỏe, giáo dục và mức sống. Các thành phần được chuẩn hóa, sau đó kết hợp bằng trung bình nhân.
+
+Ví dụ: Một nơi có thu nhập cao vẫn có thể cần cải thiện tiếp cận giáo dục.
+
+Câu hỏi tự kiểm tra: HDI sử dụng chỉ báo nào cho chiều sức khỏe?
+
+Gợi ý: Tuổi thọ kỳ vọng khi sinh.
+
+Nguồn tham khảo: https://hdr.undp.org/data-center/human-development-index
+
+### Mục tiêu phát triển bền vững
+
+Chương trình nghị sự 2030 của Liên Hợp Quốc gồm 17 mục tiêu phát triển bền vững. SDG 4 liên quan giáo dục có chất lượng, SDG 6 liên quan nước sạch và vệ sinh.
+
+Ví dụ: Một dự án cung cấp nước sạch cho trường học có thể liên quan cả SDG 6 và SDG 4.
+
+Câu hỏi tự kiểm tra: SDG nào tập trung vào nước sạch và vệ sinh?
+
+Gợi ý: SDG 6.
+
+Nguồn tham khảo: https://sdgs.un.org/goals
+
+### Tăng dân số và di cư
+
+Thay đổi dân số bằng tăng tự nhiên cộng di cư thuần khi bỏ qua điều chỉnh thống kê. Tăng tự nhiên là số sinh trừ số tử, di cư thuần là số đến trừ số đi.
+
+Ví dụ: Nếu sinh 100, tử 60, đến 30 và đi 20 thì dân số tăng 50 người.
+
+Câu hỏi tự kiểm tra: Di cư thuần âm nghĩa là gì?
+
+Gợi ý: Số người đi nhiều hơn số người đến.
+
+Nguồn tham khảo: https://sdgs.un.org/goals
+
+## Câu hỏi mẫu
 
 ### 1. An sinh xã hội
 

@@ -6,25 +6,87 @@
 - Phân biệt chất liệu hội họa và các loại hình sân khấu.
 - Liên hệ di sản nghệ thuật với bối cảnh lịch sử.
 
-## Tóm tắt kiến thức
+## Tư liệu theo chủ đề
 
-### Âm nhạc Việt Nam
+### Ngôn ngữ hội họa
 
-Văn Cao sáng tác Tiến quân ca. Nhã nhạc cung đình Huế gắn với đời sống âm nhạc cung đình, đặc biệt dưới triều Nguyễn.
+Màu sắc, đường nét, hình khối và bố cục định hướng cách người xem tiếp nhận hình ảnh. Chất liệu cũng ảnh hưởng hiệu ứng thị giác.
 
-### Hội họa
+Ví dụ: Tranh sơn mài truyền thống Việt Nam dùng nhiều lớp sơn, có thể kết hợp vàng hoặc bạc.
 
-Tô Ngọc Vân là tác giả Thiếu nữ bên hoa huệ. Sơn mài truyền thống Việt Nam sử dụng sơn ta trong nhiều công đoạn, kết hợp các lớp màu và vật liệu trang trí.
+Câu hỏi tự kiểm tra: Hai bức cùng đề tài có thể khác nhau ở những yếu tố nào?
 
-### Sân khấu dân gian
+Gợi ý: Bố cục, màu sắc, chất liệu và cách thể hiện.
 
-Chèo sử dụng hát, múa và diễn xuất, với những nhân vật như Thị Mầu trong Quan Âm Thị Kính. Ca trù là một loại hình nghệ thuật âm nhạc truyền thống có lối hát và nhạc đệm đặc trưng.
+### Nhịp trong âm nhạc và thơ
 
-### Nghệ thuật thế giới
+Nhịp tổ chức các điểm nhấn theo thời gian. Trong thơ, nhịp đọc góp phần tạo sắc thái. Trong âm nhạc, nhịp và phách tổ chức chuyển động âm thanh.
 
-Leonardo da Vinci vẽ Mona Lisa. Bản giao hưởng số 3 của Beethoven thường được gọi là Anh hùng. Một quãng tám trong hệ 12 âm bình quân gồm 12 bán âm.
+Ví dụ: Một câu thơ có thể ngắt nhịp 2/2/2 hoặc 3/3 tùy ý nghĩa.
 
-## Câu hỏi tự luyện
+Câu hỏi tự kiểm tra: Thay đổi cách ngắt nhịp có thể ảnh hưởng điều gì?
+
+Gợi ý: Có thể thay đổi nhấn ý và cảm giác nhanh, chậm khi đọc.
+
+### Di sản vật thể và phi vật thể
+
+Di sản vật thể gồm công trình, hiện vật và địa điểm. Di sản phi vật thể là thực hành, tri thức và kỹ năng được cộng đồng trao truyền.
+
+Ví dụ: Quần thể di tích Cố đô Huế là di sản thế giới; nhã nhạc cung đình là một thực hành âm nhạc truyền thống.
+
+Câu hỏi tự kiểm tra: Vì sao bảo tồn nhã nhạc cần người thực hành?
+
+Gợi ý: Vì kỹ năng và tri thức cần được truyền dạy và tiếp tục thực hành.
+
+### Nhã nhạc cung đình Huế
+
+Nhã nhạc gồm nhiều hình thức âm nhạc và múa từng được trình diễn ở cung đình Việt Nam. Nghệ thuật này được định chế hóa rõ dưới triều Nguyễn và được UNESCO ghi nhận.
+
+Ví dụ: Khi tìm hiểu Nhã nhạc, hãy liên hệ nghi lễ cung đình với không gian kiến trúc của Đại Nội Huế.
+
+Câu hỏi tự kiểm tra: Nhã nhạc gắn với không gian biểu diễn nào?
+
+Gợi ý: Cung đình Việt Nam, đặc biệt là triều Nguyễn.
+
+Nguồn tham khảo: https://ich.unesco.org/en/RL/nha-nhac-vietnamese-court-music-00074
+
+### Sơn mài và chất liệu
+
+Sơn mài là một kỹ thuật tạo hình dùng các lớp sơn và vật liệu phù hợp. Quy trình có thể gồm phủ, tạo hình và mài để làm lộ các lớp màu hoặc chất liệu bên dưới.
+
+Ví dụ: Họa sĩ có thể dùng vỏ trứng để tạo những mảng sáng trong tranh sơn mài.
+
+Câu hỏi tự kiểm tra: Vì sao công đoạn mài có thể thay đổi hình ảnh?
+
+Gợi ý: Mài làm lộ các lớp vật liệu đã được bố trí trước đó.
+
+Nguồn tham khảo: https://vnfam.vn/
+
+### Di sản Hội An và Mỹ Sơn
+
+Hội An là thương cảng cổ có dấu ấn giao lưu văn hóa. Mỹ Sơn là quần thể đền tháp Champa. Cả hai được UNESCO ghi danh năm 1999 với những giá trị văn hóa khác nhau.
+
+Ví dụ: So sánh nhà phố ở Hội An với đền tháp Mỹ Sơn để nhận ra vai trò khác nhau của hai không gian.
+
+Câu hỏi tự kiểm tra: Mỹ Sơn gắn với nền văn hóa nào?
+
+Gợi ý: Champa.
+
+Nguồn tham khảo: https://whc.unesco.org/en/list/948/
+
+### Các nhóm nhạc cụ trong dàn nhạc
+
+Dàn nhạc giao hưởng thường có bộ dây, bộ gỗ, bộ đồng và bộ gõ. Cách phân nhóm dựa vào truyền thống và cơ chế tạo âm. Flute hiện đại thường làm bằng kim loại nhưng thuộc bộ gỗ.
+
+Ví dụ: Violin thuộc bộ dây; trumpet thuộc bộ đồng.
+
+Câu hỏi tự kiểm tra: Flute thường thuộc bộ nào?
+
+Gợi ý: Bộ gỗ.
+
+Nguồn tham khảo: https://vnfam.vn/
+
+## Câu hỏi mẫu
 
 ### 1. Âm nhạc Việt Nam
 

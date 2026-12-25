@@ -1,45 +1,64 @@
 # Olympia Study Hub
 
-Trang web tĩnh tiếng Việt để ôn kiến thức tổng hợp cho học sinh chuẩn bị thi Đường lên đỉnh Olympia. Giao diện thích ứng với điện thoại và máy tính.
+Trang ôn luyện tiếng Việt cho học sinh chuẩn bị thi Đường lên đỉnh Olympia. Giao diện thích ứng với điện thoại và máy tính, chạy dưới dạng trang tĩnh.
 
-## Tính năng
+## Ngân hàng hiện có
 
-- 80 câu hỏi có đáp án, giải thích và 10 nhóm kiến thức. Các môn lịch sử, địa lý, văn học, nghệ thuật, kinh tế và xã hội được ưu tiên.
-- Flashcard có lật thẻ, trộn thẻ và đánh dấu đã thuộc hoặc cần ôn.
-- Thư viện tóm tắt theo chủ đề, tìm kiếm, trắc nghiệm theo môn và tải tài liệu.
-- Thời sự 2026 có nguồn tham khảo trực tiếp cho từng sự kiện.
-- Thi thử bốn vòng với MC, ba thí sinh ảo, đồng hồ, đoán từ khóa và Ngôi sao may mắn.
-- Đồng hồ tập trung với các mốc 25, 5, 45 phút hoặc thời lượng tùy chọn.
-- Đánh giá sau phiên, lưu lịch sử và luyện lại câu sai trên trình duyệt.
+| Môn | Số câu |
+| --- | ---: |
+| Lịch sử | 1.523 |
+| Địa lý | 1.589 |
+| Văn học | 1.574 |
+| Nghệ thuật | 1.601 |
+| Kinh tế | 1.529 |
+| Xã hội | 1.670 |
+| Toán | 1.098 |
+| Khoa học | 1.077 |
+| Tiếng Anh | 1.028 |
+| Thời sự 2026 | 31 |
+| **Tổng** | **12.720** |
 
-Thi thử sử dụng luật giản lược cho việc tự luyện. Đây là dự án độc lập, không thuộc chương trình truyền hình. Tiến độ chỉ lưu trên trình duyệt hiện tại và có thể mất khi xóa dữ liệu trình duyệt. Đồng hồ hoạt động khi trang còn mở.
+Số liệu gồm câu nền và ngân hàng tải theo môn. Thời sự được giữ theo các sự kiện có nguồn. Một phần câu hỏi là bài luyện có tham số hoặc câu hỏi đối chiếu danh mục. Hãy dùng kết hợp với tư liệu đọc và sách giáo khoa. Việc kiểm tra tự động xác nhận cấu trúc dữ liệu, chưa xác nhận độc lập mọi đáp án.
+
+## Cách học
+
+- Thư viện cho phép tìm theo môn và chủ đề, xem đáp án và giải thích.
+- Flashcard có lật thẻ, trộn thẻ và đánh dấu đã thuộc.
+- Tư liệu theo chủ đề có ví dụ, câu hỏi tự kiểm tra và liên hệ giữa các môn.
+- Thi thử mô phỏng bốn vòng, có đồng hồ và thí sinh ảo. Các bộ dự đoán phục vụ luyện tập độc lập.
+- Đánh giá lưu kết quả và hỗ trợ luyện lại câu sai trên trình duyệt hiện tại.
+
+Tiến độ lưu trên thiết bị và có thể mất khi xóa dữ liệu trình duyệt. Đồng hồ hoạt động khi trang còn mở. Dự án độc lập với chương trình truyền hình.
 
 ## Chạy tại máy
 
-Mở `index.html` bằng trình duyệt hoặc dùng Python 3:
+Mở `index.html` hoặc chạy:
 
 ```sh
-python -m http.server 4173 --bind 127.0.0.1
+npm run serve
 ```
 
 Truy cập `http://127.0.0.1:4173`. Không cần cài thư viện.
 
-## GitHub Pages
+## Cập nhật nội dung
 
-Kho này phục vụ trực tiếp các tệp ở thư mục gốc. Trong **Settings → Pages**, chọn **Deploy from a branch**, nhánh `main`, thư mục `/ (root)`, rồi lưu. GitHub sẽ cung cấp địa chỉ trang sau khi triển khai.
-
-## Nội dung và bảo trì
-
-- `data.js` chứa câu hỏi, đáp án, giải thích và nguồn thời sự. Nội dung có tham khảo bản nháp do DeepSeek hỗ trợ và được biên tập cho bộ ôn.
-- `notes.js` chứa các tóm tắt kiến thức theo môn.
-- `materials/` chứa tài liệu Markdown và ngân hàng CSV dùng được với bảng tính.
-- `app.js`, `styles.css` và `peak.svg` tạo giao diện và tương tác.
+- `data.js` chứa câu nền và thời sự.
+- `content/banks/` chứa nội dung biên soạn theo môn. `content/facts/` và `content/generated/` chứa dữ liệu đầu vào đã lưu.
+- `scripts/build-banks.cjs` tạo các tệp trong `banks/` và `bank-index.js` từ dữ liệu đầu vào.
+- `study-notes.js` và `study-notes-extra.js` chứa tư liệu đọc.
+- `materials/` chứa tài liệu Markdown và CSV toàn bộ ngân hàng.
+- `forecast.js` chứa các bộ đề dự đoán.
 
 Sau khi sửa dữ liệu, chạy:
 
 ```sh
+npm run build:banks
 npm run export
 npm test
 ```
 
-Thời sự là bộ sự kiện cố định được biên soạn cho năm 2026. Hãy cập nhật nguồn và nội dung khi sang năm mới. Các câu hỏi là tài liệu tự luyện, nên đối chiếu sách giáo khoa và nguồn chính thức khi cần.
+Ngân hàng được tải khi cần. Khi mở flashcard cho tất cả môn hoặc thi thử ngẫu nhiên, trang tải thêm các ngân hàng còn thiếu.
+
+## GitHub Pages
+
+Trong **Settings → Pages**, chọn **Deploy from a branch**, nhánh `main`, thư mục `/ (root)`. GitHub cung cấp địa chỉ trang sau khi triển khai.

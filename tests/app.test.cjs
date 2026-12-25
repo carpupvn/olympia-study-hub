@@ -11,7 +11,7 @@ function environment() {
   const context=vm.createContext({document,location:{hash:''},window:{addEventListener(){},scrollTo(){},confirm(){return true;}},
     localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},
     setInterval(){},setTimeout(){},clearTimeout(){},console,Date,Math});
-  for(const f of ['data.js','notes.js','app.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),context,{filename:f});
+  for(const f of ['data.js','notes.js','bank-index.js','bank-loader.js','study-notes.js','study-notes-extra.js','forecast.js','app.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),context,{filename:f});
   return {run:code=>vm.runInContext(code,context),app,storage};
 }
 test('question bank has valid unique questions and notes',()=>{

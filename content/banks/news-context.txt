@@ -1,0 +1,24 @@
+COP31|COP31 năm 2026 diễn ra tại thành phố nào?|Antalya|Dubai|Paris|Glasgow|Hội nghị diễn ra tại Antalya, Türkiye.|cop
+COP31|COP31 gắn với công ước khung nào của Liên Hợp Quốc?|Biến đổi khí hậu|Đa dạng văn hóa|Luật biển|Di sản thế giới|COP là hội nghị các bên của Công ước khung về biến đổi khí hậu.|cop
+COP31|Theo thông tin Liên Hợp Quốc về kết thúc COP31, vấn đề nào gây bất đồng nổi bật?|Nhiên liệu hóa thạch|Lịch thi đấu bóng đá|Phân loại nhạc cụ|Thuế nhập khẩu ô tô|Liên Hợp Quốc nêu bất đồng về nhiên liệu hóa thạch trong đàm phán.|cop
+COP31|Trong bối cảnh khí hậu, thích ứng chủ yếu nhằm điều gì?|Giảm thiệt hại do tác động khí hậu|Tăng phát thải khí nhà kính|Thay đổi lịch hội nghị|Loại bỏ mọi thay đổi thời tiết|Thích ứng giúp giảm mức dễ tổn thương trước tác động khí hậu.|cop
+Hội nghị Nước 2026|Hội nghị Nước Liên Hợp Quốc tháng 12/2026 diễn ra ở đâu?|Abu Dhabi|Geneva|Rome|Nairobi|Hội nghị diễn ra tại Abu Dhabi, Các Tiểu vương quốc Ả Rập Thống nhất.|water
+Hội nghị Nước 2026|Ngoài UAE, nước nào đồng tổ chức Hội nghị Nước 2026?|Senegal|Brazil|Canada|Nhật Bản|UAE và Senegal đồng tổ chức hội nghị.|water
+Hội nghị Nước 2026|Hội nghị Nước 2026 thúc đẩy trực tiếp mục tiêu phát triển bền vững nào?|SDG 6|SDG 4|SDG 7|SDG 13|SDG 6 hướng tới nước sạch và vệ sinh.|water
+Hội nghị Nước 2026|Nước sạch và vệ sinh có liên hệ trực tiếp nhất với lĩnh vực nào?|Sức khỏe cộng đồng|Lịch thiên văn|Thể thao mùa đông|Hội họa|Nước an toàn và vệ sinh giúp giảm nguy cơ nhiều bệnh liên quan nước.|water
+Artemis II|Artemis II phóng vào ngày nào năm 2026?|1/4|1/1|20/7|10/12|NASA ghi ngày phóng là 1/4/2026.|nasa
+Artemis II|Tàu đưa phi hành đoàn Artemis II bay quanh Mặt Trăng có tên gì?|Orion|Voyager 1|Hubble|Curiosity|Phi hành đoàn Artemis II bay trên tàu Orion.|nasa
+Artemis II|Tên lửa phóng Artemis II thuộc hệ thống nào của NASA?|SLS|Falcon 9|Ariane 5|Saturn V|SLS là tên lửa NASA sử dụng cho chuyến bay Artemis II.|nasa
+Artemis II|Artemis II thuộc dạng nhiệm vụ nào?|Bay có người quanh Mặt Trăng|Đưa người hạ cánh trên Sao Hỏa|Đặt kính thiên văn trên Sao Kim|Đổ bộ có người lên tiểu hành tinh|Artemis II là chuyến bay thử có người quanh Mặt Trăng.|nasa
+World Cup 2026|Đội nào giành chức vô địch World Cup nam 2026?|Tây Ban Nha|Argentina|Pháp|Anh|Tây Ban Nha thắng Argentina trong trận chung kết.|fifa
+World Cup 2026|Đội á quân World Cup nam 2026 là đội nào?|Argentina|Tây Ban Nha|Anh|Pháp|Argentina thua Tây Ban Nha ở trận chung kết.|fifa
+World Cup 2026|Tỉ số chung kết World Cup nam 2026 là bao nhiêu?|Tây Ban Nha 1–0 Argentina|Tây Ban Nha 2–0 Argentina|Tây Ban Nha 1–1 Argentina|Argentina 2–1 Tây Ban Nha|Trận chung kết kết thúc 1–0 sau hiệp phụ.|fifa
+World Cup 2026|Ai ghi bàn quyết định trong trận chung kết World Cup nam 2026?|Ferran Torres|Lionel Messi|Kylian Mbappé|Bukayo Saka|Ferran Torres ghi bàn ở phút 106 theo FIFA.|fifa
+Olympic mùa đông 2026|Milano Cortina 2026 diễn ra ở nước nào?|Italy|Pháp|Thụy Sĩ|Canada|Italy đăng cai Thế vận hội mùa đông Milano Cortina 2026.|ioc
+Olympic mùa đông 2026|Thế vận hội mùa đông Milano Cortina diễn ra từ ngày nào?|6 đến 22/2/2026|6 đến 22/3/2026|1 đến 15/1/2026|1 đến 15/7/2026|Lịch Olympic mùa đông là 6–22/2/2026.|ioc
+Olympic mùa đông 2026|Lễ bế mạc Olympic mùa đông 2026 được tổ chức ở đâu?|Verona Arena|Đấu trường Colosseum|Sân San Siro|Cung điện Versailles|Theo IOC, Verona Arena là địa điểm lễ bế mạc.|ioc
+Olympic mùa đông 2026|Môn nào có màn ra mắt tại Olympic mùa đông Milano Cortina 2026?|Trượt tuyết leo núi|Bóng chày|Bóng rổ|Điền kinh|Trượt tuyết leo núi lần đầu có mặt trong chương trình Olympic mùa đông.|ioc
+Đại hội Y tế Thế giới 2026|Đại hội Y tế Thế giới lần thứ 79 họp tại thành phố nào?|Geneva|Vienna|New York|Madrid|WHA79 diễn ra tại Geneva, Thụy Sĩ.|who
+Đại hội Y tế Thế giới 2026|Tổ chức nào gắn với Đại hội Y tế Thế giới?|WHO|WTO|IMF|UNESCO|Đại hội là cơ quan quyết định chính sách của WHO.|who
+Đại hội Y tế Thế giới 2026|WHA79 được tổ chức trong khoảng thời gian nào?|18–23/5/2026|18–23/6/2026|1–6/1/2026|10–15/12/2026|WHO ghi kỳ họp diễn ra từ 18 đến 23/5/2026.|who
+Đại hội Y tế Thế giới 2026|Lĩnh vực nào được thảo luận cùng biến đổi khí hậu tại WHA79?|Chất lượng không khí và sức khỏe|Luật hàng hải|Lịch sử hội họa|Thể thao học đường|WHO có phiên thảo luận về sức khỏe, khí hậu và chất lượng không khí.|who

@@ -6,25 +6,65 @@
 - Học từ theo cụm và theo chủ đề.
 - Chú ý hòa hợp chủ ngữ, động từ và giới từ.
 
-## Tóm tắt kiến thức
+## Tư liệu theo chủ đề
 
-### Hiện tại đơn
+### Các thì và dấu hiệu thời gian
 
-Dùng hiện tại đơn cho thói quen và sự thật phổ biến. Với he, she, it, động từ thường thêm -s hoặc -es. Ví dụ she goes to school every day.
+Hiện tại đơn diễn tả thói quen và sự thật chung. Quá khứ đơn diễn tả sự việc đã kết thúc. Hiện tại hoàn thành liên hệ quá khứ với hiện tại.
 
-### Quá khứ đơn
+Ví dụ: She visits Hue every year. She visited Hue last year.
 
-Dùng quá khứ đơn cho sự việc đã kết thúc trong quá khứ. Động từ có quy tắc thêm -ed, còn động từ bất quy tắc cần học riêng, như go thành went.
+Câu hỏi tự kiểm tra: Với since 2020, cấu trúc nào thường phù hợp khi việc còn tiếp diễn?
 
-### Hiện tại hoàn thành
+Gợi ý: Hiện tại hoàn thành, chẳng hạn has lived since 2020.
 
-Cấu trúc have hoặc has + phân từ quá khứ. Since đi với mốc thời gian, for đi với khoảng thời gian.
+### Dạng động từ
 
-### Từ vựng và giới từ
+Sau động từ khuyết thiếu thường dùng nguyên mẫu không to. Sau have trong các thì hoàn thành dùng quá khứ phân từ.
 
-Essential gần nghĩa với necessary. Interested đi cùng in. Chọn a hoặc an theo âm đầu của từ đứng sau, như an hour và a university.
+Ví dụ: She can write. She has written.
 
-## Câu hỏi tự luyện
+Câu hỏi tự kiểm tra: Điền dạng của go sau has trong một câu hoàn thành.
+
+Gợi ý: Gone, như trong she has gone.
+
+### Câu điều kiện
+
+Zero conditional thường dùng hiện tại đơn cho quy luật. First conditional thường dùng hiện tại đơn sau if và will ở mệnh đề kết quả. Second conditional diễn tả tình huống giả định hiện tại hoặc tương lai.
+
+Ví dụ: If it rains, we will stay home. If I had more time, I would read more.
+
+Câu hỏi tự kiểm tra: If I had more time, I would read more thuộc loại nào?
+
+Gợi ý: Câu điều kiện loại hai.
+
+Nguồn tham khảo: https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2
+
+### Mệnh đề quan hệ
+
+Who thường chỉ người, which chỉ vật, whose thể hiện sở hữu. Mệnh đề không xác định bổ sung thông tin và thường được ngăn bằng dấu phẩy. Không dùng that để mở đầu loại không xác định.
+
+Ví dụ: My sister, who lives in Hue, is visiting. Phần giữa hai dấu phẩy bổ sung thông tin.
+
+Câu hỏi tự kiểm tra: Có dùng that thay who trong ví dụ này được không?
+
+Gợi ý: Không, đây là mệnh đề quan hệ không xác định.
+
+Nguồn tham khảo: https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2
+
+### Câu bị động
+
+Câu bị động thường dùng be theo đúng thì cộng phân từ quá khứ. Người thực hiện có thể được nêu bằng by khi cần.
+
+Ví dụ: They built the bridge in 2010. The bridge was built in 2010.
+
+Câu hỏi tự kiểm tra: Dạng bị động quá khứ đơn của build là gì?
+
+Gợi ý: Was hoặc were + built.
+
+Nguồn tham khảo: https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2
+
+## Câu hỏi mẫu
 
 ### 1. Vocabulary
 

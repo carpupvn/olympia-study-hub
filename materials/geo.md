@@ -6,25 +6,97 @@
 - Phân biệt gió mùa, địa hình và mạng lưới sông ngòi.
 - Liên hệ vị trí địa lý với khí hậu và hoạt động kinh tế.
 
-## Tóm tắt kiến thức
+## Tư liệu theo chủ đề
 
-### Bản đồ và tỉ lệ
+### Tỉ lệ bản đồ
 
-Tỉ lệ 1:n cho biết một đơn vị trên bản đồ tương ứng n đơn vị ngoài thực địa. Ví dụ 1:100.000 nghĩa là 1 cm tương ứng 1 km.
+Tỉ lệ 1:n cho biết một đơn vị trên bản đồ tương ứng n đơn vị ngoài thực địa. Phải đổi về cùng đơn vị trước khi tính.
 
-### Khí hậu Việt Nam
+Ví dụ: Ở tỉ lệ 1:100.000, 2 cm tương ứng 2 km.
 
-Khí hậu chịu ảnh hưởng gió mùa và địa hình. Mùa đông miền Bắc có gió mùa Đông Bắc; mùa hạ nhiều nơi chịu tác động của gió mùa Tây Nam.
+Câu hỏi tự kiểm tra: Ở tỉ lệ 1:50.000, 4 cm tương ứng bao nhiêu?
 
-### Địa hình và sông ngòi
+Gợi ý: 200.000 cm, tức 2 km.
 
-Đồng bằng sông Hồng và sông Cửu Long là hai đồng bằng châu thổ lớn. Dãy Bạch Mã vươn ra biển tại khu vực đèo Hải Vân.
+### Sông ngòi và đồng bằng
 
-### Trái Đất
+Sông vận chuyển nước và vật liệu. Khi dòng chảy giảm tốc, một phần phù sa lắng đọng, góp phần bồi tụ đồng bằng.
 
-Xích đạo chia Trái Đất thành hai bán cầu Bắc và Nam. Thái Bình Dương là đại dương lớn nhất. Đường kinh tuyến nối hai cực, vĩ tuyến song song với xích đạo.
+Ví dụ: Đồng bằng sông Hồng gắn với hệ thống sông Hồng và sông Thái Bình.
 
-## Câu hỏi tự luyện
+Câu hỏi tự kiểm tra: Vì sao cửa sông có thể thay đổi theo thời gian?
+
+Gợi ý: Bồi tụ, xói lở, dòng chảy và tác động của con người đều có thể làm thay đổi.
+
+### Khí hậu và địa hình
+
+Vĩ độ, độ cao, hướng núi, biển và hoàn lưu khí quyển cùng chi phối khí hậu. Một yếu tố riêng lẻ hiếm khi giải thích toàn bộ.
+
+Ví dụ: Sườn đón gió thường mưa nhiều hơn sườn khuất gió trong điều kiện thích hợp.
+
+Câu hỏi tự kiểm tra: Vì sao vùng núi cao thường mát hơn vùng thấp cùng vĩ độ?
+
+Gợi ý: Nhiệt độ tầng đối lưu thường giảm theo độ cao, dù có ngoại lệ.
+
+### Đô thị hóa
+
+Đô thị hóa liên quan đến tăng tỷ trọng dân đô thị và mở rộng không gian, chức năng đô thị. Mật độ và tỷ lệ dân đô thị là hai chỉ số khác nhau.
+
+Ví dụ: Một vùng 1 triệu dân với 600.000 dân đô thị có tỷ lệ dân đô thị 60%.
+
+Câu hỏi tự kiểm tra: Mật độ tăng có luôn đồng nghĩa tỷ lệ dân đô thị tăng không?
+
+Gợi ý: Không. Mật độ có thể tăng ngay cả khi cơ cấu đô thị và nông thôn không đổi.
+
+### Đọc đường đồng mức
+
+Đường đồng mức nối các điểm có cùng độ cao trên bản đồ. Khoảng cách ngang giữa những đường có chênh cao bằng nhau giúp nhận biết độ dốc.
+
+Ví dụ: Các đường sát nhau thường biểu thị sườn dốc hơn các đường cách xa nhau.
+
+Câu hỏi tự kiểm tra: Hai đường đồng mức sát nhau gợi ý điều gì?
+
+Gợi ý: Địa hình dốc tương đối lớn nếu khoảng cao đều nhau.
+
+Nguồn tham khảo: https://education.nationalgeographic.org/
+
+### Kinh độ và vĩ độ
+
+Vĩ độ đo vị trí về phía bắc hoặc nam so với xích đạo. Kinh độ đo vị trí đông hoặc tây so với kinh tuyến gốc. Một độ kinh tuyến có độ dài thay đổi theo vĩ độ.
+
+Ví dụ: Điểm 20°B, 105°Đ nằm ở bán cầu Bắc và bán cầu Đông.
+
+Câu hỏi tự kiểm tra: Điểm 10°N nằm ở bán cầu nào nếu N là Nam?
+
+Gợi ý: Bán cầu Nam.
+
+Nguồn tham khảo: https://education.nationalgeographic.org/
+
+### Gió mùa và mưa
+
+Gió mùa thay đổi hướng chủ đạo theo mùa. Lượng mưa còn phụ thuộc địa hình, nguồn ẩm và các hệ thống thời tiết. Sườn đón gió thường có điều kiện tạo mưa thuận lợi hơn.
+
+Ví dụ: Không khí ẩm bị nâng lên sườn núi sẽ lạnh đi và có thể ngưng tụ.
+
+Câu hỏi tự kiểm tra: Vì sao sườn đón gió thường mưa nhiều hơn?
+
+Gợi ý: Không khí ẩm bị nâng lên, lạnh đi và có thể ngưng tụ.
+
+Nguồn tham khảo: https://education.nationalgeographic.org/
+
+### Đổi đơn vị khi đọc bản đồ
+
+Ở tỉ lệ 1:n, mỗi đơn vị độ dài trên bản đồ ứng với n đơn vị thực tế. Hãy đổi về cùng đơn vị trước khi tính.
+
+Ví dụ: Ở tỉ lệ 1:100.000, 3 cm tương ứng 300.000 cm, tức 3 km.
+
+Câu hỏi tự kiểm tra: Ở tỉ lệ 1:200.000, 4 cm ứng với bao nhiêu km?
+
+Gợi ý: 8 km.
+
+Nguồn tham khảo: https://education.nationalgeographic.org/
+
+## Câu hỏi mẫu
 
 ### 1. Khí hậu Việt Nam
 

@@ -6,25 +6,77 @@
 - Nhớ công thức diện tích, thể tích và định lý Pythagore.
 - Phân biệt xác suất và tần suất thực nghiệm.
 
-## Tóm tắt kiến thức
+## Tư liệu theo chủ đề
 
 ### Phần trăm và tỉ lệ
 
-Muốn tính p% của a, lấy a × p / 100. Hai đại lượng tỉ lệ thuận có dạng y = kx với k không đổi.
+Phần trăm là một phân số có mẫu 100. Mức thay đổi tương đối lấy chênh lệch chia giá trị ban đầu.
 
-### Đại số
+Ví dụ: Từ 80 lên 100 là tăng 20/80 = 25%.
 
-Giải phương trình bằng các phép biến đổi tương đương. Với ax² + bx + c = 0 và a khác 0, biệt thức Δ = b² − 4ac giúp xác định số nghiệm thực.
+Câu hỏi tự kiểm tra: Tăng 10% rồi giảm 10% có trở về giá trị ban đầu không?
 
-### Hình học
+Gợi ý: Không. Nhân 1,1 × 0,9 = 0,99, còn 99% ban đầu.
 
-Tam giác vuông có a² + b² = c² với c là cạnh huyền. Diện tích hình tròn là πr², chu vi là 2πr.
+### Đọc đồ thị
 
-### Xác suất
+Hệ số góc của đường thẳng bằng độ thay đổi tung độ chia độ thay đổi hoành độ. Luôn kiểm tra đơn vị và chiều trục.
 
-Với các kết quả đồng khả năng, xác suất bằng số kết quả thuận lợi chia tổng số kết quả. Gieo xúc xắc cân đối có xác suất ra số chẵn là 3/6.
+Ví dụ: Qua (0, 2) và (2, 6), hệ số góc là 2.
 
-## Câu hỏi tự luyện
+Câu hỏi tự kiểm tra: Nếu tung độ giảm khi hoành độ tăng, hệ số góc có dấu gì?
+
+Gợi ý: Âm, với đường thẳng không đứng.
+
+### Phần trăm và điểm phần trăm
+
+Khi so sánh hai tỉ lệ, hiệu của chúng được tính bằng điểm phần trăm. Mức thay đổi tương đối lấy hiệu chia cho giá trị ban đầu.
+
+Ví dụ: Từ 40% lên 50% là tăng 10 điểm phần trăm, tương đương tăng tương đối 25%.
+
+Câu hỏi tự kiểm tra: Từ 20% lên 30% tăng tương đối bao nhiêu?
+
+Gợi ý: 50%.
+
+Nguồn tham khảo: https://www.khanacademy.org/math
+
+### Xác suất trong mô hình đều
+
+Nếu các kết quả có khả năng xảy ra như nhau, xác suất của biến cố bằng số kết quả thuận lợi chia tổng số kết quả. Cần xác định rõ không gian mẫu.
+
+Ví dụ: Với xúc xắc cân đối, xác suất ra số chẵn là 3/6 = 1/2.
+
+Câu hỏi tự kiểm tra: Xác suất ra số lớn hơn 4 trên xúc xắc sáu mặt là bao nhiêu?
+
+Gợi ý: 2/6 = 1/3.
+
+Nguồn tham khảo: https://www.khanacademy.org/math
+
+### Hệ số góc của đường thẳng
+
+Với hai điểm có hoành độ khác nhau, hệ số góc bằng hiệu tung độ chia hiệu hoành độ. Hệ số dương biểu thị đường thẳng đi lên khi nhìn từ trái sang phải.
+
+Ví dụ: Qua (0, 1) và (2, 5), hệ số góc bằng (5−1)/(2−0) = 2.
+
+Câu hỏi tự kiểm tra: Đường qua (0, 3) và (1, 1) có hệ số góc bao nhiêu?
+
+Gợi ý: -2.
+
+Nguồn tham khảo: https://www.khanacademy.org/math
+
+### Diện tích và đơn vị
+
+Diện tích đo phần mặt phẳng bị bao phủ, thường dùng đơn vị vuông. Khi mọi độ dài của một hình đồng dạng tăng k lần, diện tích tăng k² lần.
+
+Ví dụ: Nếu cạnh hình vuông tăng từ 2 cm lên 6 cm, diện tích tăng từ 4 lên 36 cm².
+
+Câu hỏi tự kiểm tra: Tăng cạnh hình vuông gấp đôi thì diện tích gấp mấy lần?
+
+Gợi ý: 4 lần.
+
+Nguồn tham khảo: https://www.khanacademy.org/math
+
+## Câu hỏi mẫu
 
 ### 1. Phần trăm
 

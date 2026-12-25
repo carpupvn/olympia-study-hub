@@ -6,25 +6,97 @@
 - Nhận biết thể thơ, người kể chuyện và biện pháp tu từ.
 - Ôn các tác phẩm tiêu biểu của văn học trung đại và hiện đại.
 
-## Tóm tắt kiến thức
+## Tư liệu theo chủ đề
 
-### Văn học trung đại
+### Người kể chuyện và điểm nhìn
 
-Truyện Kiều của Nguyễn Du sử dụng thể lục bát. Nguyễn Trãi nổi bật với Bình Ngô đại cáo và Quốc âm thi tập. Khi ôn, hãy ghép tác giả với tác phẩm và bối cảnh.
+Ngôi kể cho biết ai kể. Điểm nhìn cho biết thông tin và cảm nhận được lọc qua ai. Người kể ngôi thứ ba vẫn có thể tập trung vào một nhân vật.
 
-### Thơ hiện đại
+Ví dụ: Một đoạn chỉ kể những gì nhân vật A nhìn thấy có thể mang điểm nhìn của A.
 
-Đây thôn Vĩ Dạ của Hàn Mặc Tử gắn với cảnh sắc Huế. Bầm ơi của Tố Hữu thể hiện tình cảm với người mẹ nông dân.
+Câu hỏi tự kiểm tra: Người kể xưng tôi có luôn biết suy nghĩ mọi nhân vật không?
 
-### Truyện ngắn
+Gợi ý: Không. Thông tin thường bị giới hạn bởi trải nghiệm và hiểu biết của người kể.
 
-Làng của Kim Lân xây dựng nhân vật ông Hai. Những ngôi sao xa xôi của Lê Minh Khuê kể về Phương Định, Nho và Thao trên tuyến Trường Sơn.
+### Ẩn dụ và hoán dụ
 
-### Biện pháp tu từ
+Ẩn dụ dựa trên nét tương đồng. Hoán dụ dựa trên quan hệ gần gũi như bộ phận với toàn thể. Cần xét ngữ cảnh sử dụng.
 
-Ẩn dụ dựa trên nét tương đồng, hoán dụ dựa trên quan hệ gần gũi. Nhân hóa gán đặc điểm của con người cho sự vật. Điệp ngữ lặp từ để nhấn mạnh.
+Ví dụ: Gọi tuổi trẻ là mùa xuân thường dựa trên nét tương đồng. Dùng áo trắng để chỉ học sinh có thể là hoán dụ.
 
-## Câu hỏi tự luyện
+Câu hỏi tự kiểm tra: Khi dùng mái đầu bạc để gợi người cao tuổi, quan hệ nào nổi bật?
+
+Gợi ý: Quan hệ bộ phận với toàn thể, thường là hoán dụ.
+
+### Nhịp và thể thơ
+
+Thể thơ có thể nhận biết từ số tiếng, cách gieo vần và nhịp. Lục bát thường xen câu sáu tiếng với câu tám tiếng.
+
+Ví dụ: Truyện Kiều sử dụng thể lục bát.
+
+Câu hỏi tự kiểm tra: Một cặp lục bát cơ bản có bao nhiêu tiếng?
+
+Gợi ý: 14 tiếng, gồm một câu sáu và một câu tám.
+
+### Tác phẩm và bối cảnh
+
+Đọc tác phẩm nên đặt nhân vật, ngôn ngữ và xung đột vào hoàn cảnh sáng tác. Bối cảnh hỗ trợ giải thích, nhưng chi tiết văn bản vẫn là căn cứ chính.
+
+Ví dụ: Những ngôi sao xa xôi gắn với hình ảnh nữ thanh niên xung phong trên tuyến Trường Sơn.
+
+Câu hỏi tự kiểm tra: Khi phân tích nhân vật, nên dẫn chứng từ đâu?
+
+Gợi ý: Từ chi tiết, hành động và lời nói trong tác phẩm, kết hợp bối cảnh.
+
+### Nhận diện thể thơ
+
+Lục bát thường tổ chức các dòng sáu và tám tiếng, với quy tắc hiệp vần. Thơ thất ngôn dùng dòng bảy tiếng. Khi nhận diện, cần xem thêm cách tổ chức vần và luật thơ.
+
+Ví dụ: Một cặp lục bát cơ bản có tổng cộng 14 tiếng.
+
+Câu hỏi tự kiểm tra: Chỉ dựa vào hai dòng 6 và 8 tiếng đã đủ kết luận chắc chắn là lục bát chưa?
+
+Gợi ý: Cần xét thêm cách gieo vần và ngữ cảnh thể thơ.
+
+Nguồn tham khảo: https://baotangvanhoc.vn/
+
+### Phân tích nhân vật
+
+Có thể tìm hiểu nhân vật qua hành động, lời nói, suy nghĩ và cách người khác nhìn nhận họ. Khi đánh giá, hãy dẫn bằng chứng cụ thể và xét hoàn cảnh.
+
+Ví dụ: Một nhân vật ngập ngừng trước quyết định có thể đang phân vân. Những chi tiết tiếp theo giúp kiểm tra cách hiểu.
+
+Câu hỏi tự kiểm tra: Điều gì giúp kiểm chứng nhận xét về tính cách?
+
+Gợi ý: Các chi tiết hành động, lời nói và bối cảnh trong tác phẩm.
+
+Nguồn tham khảo: https://baotangvanhoc.vn/
+
+### Luận điểm và bằng chứng
+
+Luận điểm là ý kiến chính cần làm sáng tỏ. Lí lẽ giải thích vì sao ý kiến hợp lý, còn bằng chứng cung cấp chi tiết hỗ trợ. Một đoạn nghị luận cần liên kết ba thành phần.
+
+Ví dụ: Nếu nhận xét nhân vật giàu lòng nhân ái, hãy chọn hành động cụ thể và giải thích ý nghĩa của nó.
+
+Câu hỏi tự kiểm tra: Một nhận xét chung có tự nó chứng minh được luận điểm không?
+
+Gợi ý: Cần lí lẽ và bằng chứng phù hợp để hỗ trợ.
+
+Nguồn tham khảo: https://baotangvanhoc.vn/
+
+### Hình ảnh và biện pháp tu từ
+
+So sánh đặt hai đối tượng cạnh nhau theo một nét chung. Ẩn dụ chuyển tên gọi dựa trên nét tương đồng. Hoán dụ dựa trên mối liên hệ gần gũi giữa hai đối tượng.
+
+Ví dụ: Gọi dòng sông là dải lụa có thể tạo ẩn dụ về dáng mềm mại.
+
+Câu hỏi tự kiểm tra: Ẩn dụ thường dựa trên quan hệ nào?
+
+Gợi ý: Sự tương đồng.
+
+Nguồn tham khảo: https://baotangvanhoc.vn/
+
+## Câu hỏi mẫu
 
 ### 1. Truyện Kiều
 

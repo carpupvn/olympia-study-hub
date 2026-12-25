@@ -6,25 +6,87 @@
 - Phân biệt nguyên tố, hợp chất và hỗn hợp.
 - Nắm các quá trình quang hợp, hô hấp và di truyền.
 
-## Tóm tắt kiến thức
+## Tư liệu theo chủ đề
 
-### Vật lý
+### Năng lượng và công
 
-Cường độ dòng điện đo bằng ampe, hiệu điện thế bằng vôn, điện trở bằng ôm. Công suất có đơn vị oát. Lực được đo bằng niutơn.
+Công cơ học truyền năng lượng khi lực có thành phần theo hướng dịch chuyển. Động năng phụ thuộc khối lượng và bình phương tốc độ.
 
-### Hóa học
+Ví dụ: Với cùng khối lượng, tốc độ tăng gấp đôi làm động năng tăng bốn lần.
 
-Nguyên tố gồm các nguyên tử cùng số proton. Nước có công thức H₂O. Natri có ký hiệu Na, oxygen có ký hiệu O.
+Câu hỏi tự kiểm tra: Vì sao tăng tốc độ có tác động lớn đến động năng?
 
-### Sinh học
+Gợi ý: Vì động năng bằng mv²/2.
 
-Quang hợp ở thực vật diễn ra chủ yếu trong lục lạp, sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ. DNA mang thông tin di truyền ở phần lớn sinh vật.
+### Chu trình carbon
 
-### Thiên văn
+Carbon luân chuyển giữa khí quyển, sinh vật, đất, đại dương và đá. Đốt nhiên liệu hóa thạch chuyển thêm carbon vào khí quyển.
 
-Hệ Mặt Trời có tám hành tinh. Sao Thủy gần Mặt Trời nhất. Mặt Trăng là vệ tinh tự nhiên của Trái Đất và phản xạ ánh sáng Mặt Trời.
+Ví dụ: Thực vật hấp thụ CO₂ trong quang hợp, hô hấp và phân hủy có thể trả carbon về môi trường.
 
-## Câu hỏi tự luyện
+Câu hỏi tự kiểm tra: Vì sao chủ đề khí hậu liên quan đến sinh học?
+
+Gợi ý: Các quá trình sinh học tham gia trao đổi và lưu trữ carbon.
+
+### Tế bào và thông tin di truyền
+
+DNA lưu giữ thông tin di truyền ở phần lớn sinh vật. Ở tế bào nhân thực, nhiều DNA nằm trong nhân. Lục lạp thực hiện quang hợp ở thực vật.
+
+Ví dụ: Tế bào lá có thể chứa nhiều lục lạp, còn tế bào rễ thường ít hoặc không có lục lạp.
+
+Câu hỏi tự kiểm tra: Vì sao không nên nói mọi tế bào thực vật đều quang hợp?
+
+Gợi ý: Nhiều tế bào không có lục lạp hoặc không nhận đủ ánh sáng.
+
+### Tốc độ và vận tốc
+
+Tốc độ mô tả mức nhanh chậm theo quãng đường và thời gian. Vận tốc còn có hướng, và vận tốc trung bình dựa trên độ dời.
+
+Ví dụ: Một người đi 100 m rồi quay lại điểm xuất phát trong 40 s có tốc độ trung bình 5 m/s và vận tốc trung bình bằng 0.
+
+Câu hỏi tự kiểm tra: Vì sao vận tốc trung bình trong ví dụ bằng 0?
+
+Gợi ý: Độ dời tổng cộng bằng 0.
+
+Nguồn tham khảo: https://openstax.org/subjects/science
+
+### Nguyên tử và đồng vị
+
+Số proton xác định nguyên tố. Các đồng vị của cùng nguyên tố có số proton bằng nhau và số neutron khác nhau. Nguyên tử trung hòa có số electron bằng số proton.
+
+Ví dụ: Carbon-12 có 6 proton và 6 neutron, carbon-14 có 6 proton và 8 neutron.
+
+Câu hỏi tự kiểm tra: Hai nguyên tử cùng số proton nhưng khác số neutron thuộc quan hệ nào?
+
+Gợi ý: Chúng là đồng vị của cùng một nguyên tố.
+
+Nguồn tham khảo: https://openstax.org/subjects/science
+
+### Dòng năng lượng trong hệ sinh thái
+
+Sinh vật sản xuất chuyển năng lượng ánh sáng thành năng lượng hóa học trong nhiều hệ sinh thái. Năng lượng truyền qua các bậc dinh dưỡng và một phần tỏa ra dưới dạng nhiệt.
+
+Ví dụ: Trong chuỗi cỏ, châu chấu, ếch, cỏ là sinh vật sản xuất.
+
+Câu hỏi tự kiểm tra: Năng lượng có được tái tuần hoàn giống vật chất không?
+
+Gợi ý: Không, năng lượng đi qua hệ và dần tỏa ra dưới dạng nhiệt.
+
+Nguồn tham khảo: https://openstax.org/subjects/science
+
+### Sóng và tần số
+
+Tần số là số dao động mỗi giây, đo bằng hertz. Bước sóng là khoảng cách giữa hai điểm gần nhau dao động cùng pha trên phương truyền. Tốc độ sóng v bằng tần số f nhân bước sóng λ.
+
+Ví dụ: Sóng có f = 5 Hz và λ = 2 m truyền với tốc độ 10 m/s.
+
+Câu hỏi tự kiểm tra: Nếu tốc độ không đổi và tần số tăng gấp đôi, bước sóng đổi thế nào?
+
+Gợi ý: Giảm còn một nửa.
+
+Nguồn tham khảo: https://openstax.org/subjects/science
+
+## Câu hỏi mẫu
 
 ### 1. Điện học
 
