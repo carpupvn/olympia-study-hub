@@ -7,9 +7,10 @@ const root=path.resolve(__dirname,'..');
 function environment() {
   const app={innerHTML:''};
   const storage=new Map();
-  const sessionStorage=new Map([['olympia_session',JSON.stringify({issuedAt:Date.now(),expiresAt:Date.now()+8*60*60*1000,token:'a'.repeat(64)})]]);
+  const sessionCookie=encodeURIComponent(JSON.stringify({issuedAt:Date.now(),expiresAt:Date.now()+30*24*60*60*1000,token:'a'.repeat(64)}));
+  const sessionStorage=new Map();
   const rootElement={style:{},setAttribute(){},removeAttribute(){}};
-  const document={documentElement:rootElement,querySelector:s=>s==='#app'?app:null,addEventListener(){},querySelectorAll(){return [];}};
+  const document={documentElement:rootElement,cookie:'olympia_session='+sessionCookie,querySelector:s=>s==='#app'?app:null,addEventListener(){},querySelectorAll(){return [];}};
   const context=vm.createContext({document,location:{hash:''},window:{sessionStorage:{getItem:k=>sessionStorage.get(k)??null,setItem:(k,v)=>sessionStorage.set(k,v),removeItem:k=>sessionStorage.delete(k)},matchMedia(){return {matches:false,addEventListener(){}}},addEventListener(){},scrollTo(){},confirm(){return true;}},
     localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},
     setInterval(){},setTimeout(){},clearTimeout(){},console,Date,Math});

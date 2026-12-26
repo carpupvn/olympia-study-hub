@@ -66,14 +66,14 @@ Trong **Settings → Pages**, chọn **Deploy from a branch**, nhánh `main`, th
 
 - Đăng nhập chỉ cần mật khẩu. Khách chỉ thấy trang thi thử và trang đăng nhập. Kết quả thi thử của khách chỉ tồn tại trong phiên hiện tại.
 - Đăng nhập mở trang cá nhân, thống kê, lịch sử, cài đặt, thư viện và ngân hàng luyện tập.
-- Mật khẩu được kiểm tra bằng PBKDF2-HMAC-SHA-256, salt ngẫu nhiên 16 byte và 150.000 vòng. Phiên đăng nhập nằm trong sessionStorage, hết hạn sau 8 giờ; sau 5 lần nhập sai, biểu mẫu khóa 5 phút.
+- Mật khẩu được kiểm tra bằng PBKDF2-HMAC-SHA-256, salt ngẫu nhiên 16 byte và 150.000 vòng. Phiên đăng nhập được lưu trong cookie 30 ngày để lần sau không cần nhập lại mật khẩu; giới hạn 5 lần nhập sai trong 5 phút được lưu trong sessionStorage.
 - Giao diện có chế độ theo hệ thống, sáng và tối. Lựa chọn được lưu bằng khóa olympia_theme.
 - Cài đặt cho phép bật/tắt đọc câu hỏi thành tiếng và xóa tiến độ lưu trên thiết bị.
 - Lượt thi khách không ghi lịch sử. Dữ liệu học của tài khoản được lưu cục bộ trong trình duyệt, không đồng bộ giữa các thiết bị.
 
 ## Giới hạn bảo mật
 
-Olympia Study Hub là trang tĩnh. Mã xác thực và mã băm được gửi tới trình duyệt, vì vậy người dùng có thể đọc hoặc sửa logic bằng DevTools. Kiểm tra toàn vẹn chỉ phát hiện một số thay đổi đơn giản; không thể ngăn việc bỏ qua đăng nhập hoặc bảo vệ dữ liệu nhạy cảm. Không dùng tài khoản này cho dữ liệu riêng tư hay dịch vụ khác.
+Olympia Study Hub là trang tĩnh. Mã xác thực, mã băm và cookie phiên đều do trình duyệt xử lý; cookie không có cờ HttpOnly và người dùng có thể đọc hoặc sửa logic bằng DevTools. Kiểm tra toàn vẹn chỉ phát hiện một số thay đổi đơn giản; không thể ngăn việc bỏ qua đăng nhập hoặc bảo vệ dữ liệu nhạy cảm. Không dùng tài khoản này cho dữ liệu riêng tư hay dịch vụ khác.
 
 > Đây là công cụ học tập phi lợi nhuận. Hệ thống xác thực chỉ nhằm mục đích phân quyền sử dụng, không bảo vệ dữ liệu nhạy cảm. Vui lòng không chỉnh sửa mã nguồn.
 

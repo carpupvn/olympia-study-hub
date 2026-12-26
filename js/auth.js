@@ -4,21 +4,33 @@ const AUTH_ATTEMPT_KEY = "olympia_login_attempts";
 function authStorage() {
   try { return window.sessionStorage; } catch { return null; }
 }
+function authCookieFlags() {
+  return window.location?.protocol === "https:" ? "; Secure" : "";
+}
+function authReadCookie() {
+  const entry = document.cookie.split(";").map(part => part.trim()).find(part => part.startsWith(AUTH_SESSION_KEY + "="));
+  if (!entry) return null;
+  try { return JSON.parse(decodeURIComponent(entry.slice(AUTH_SESSION_KEY.length + 1))); }
+  catch { return null; }
+}
+function authWriteCookie(session) {
+  const maxAge = OLYMPIA_AUTH_CONFIG.sessionDays * 24 * 60 * 60;
+  document.cookie = AUTH_SESSION_KEY + "=" + encodeURIComponent(JSON.stringify(session)) +
+    "; Max-Age=" + maxAge + "; Path=/; SameSite=Strict" + authCookieFlags();
+}
+function authClearCookie() {
+  document.cookie = AUTH_SESSION_KEY + "=; Max-Age=0; Path=/; SameSite=Strict" + authCookieFlags();
+}
 function authSavedSession() {
-  const storage = authStorage();
-  if (!storage) return null;
   try {
-    const value = JSON.parse(storage.getItem(AUTH_SESSION_KEY) || "null");
+    const value = authReadCookie();
     if (!value || typeof value.expiresAt !== "number" || value.expiresAt <= Date.now() ||
         typeof value.token !== "string" || value.token.length < 32) {
-      storage.removeItem(AUTH_SESSION_KEY);
+      authClearCookie();
       return null;
     }
     return value;
-  } catch {
-    try { storage.removeItem(AUTH_SESSION_KEY); } catch {}
-    return null;
-  }
+  } catch { return null; }
 }
 function authSession() {
   return authSavedSession();
@@ -69,8 +81,8 @@ async function authenticate(password) {
       window.crypto.getRandomValues(tokenBytes);
       const token = Array.from(tokenBytes, byte => byte.toString(16).padStart(2, "0")).join("");
       const now = Date.now();
-      const session = { issuedAt: now, expiresAt: now + OLYMPIA_AUTH_CONFIG.sessionHours * 60 * 60 * 1000, token };
-      storage?.setItem(AUTH_SESSION_KEY, JSON.stringify(session));
+      const session = { issuedAt: now, expiresAt: now + OLYMPIA_AUTH_CONFIG.sessionDays * 24 * 60 * 60 * 1000, token };
+      authWriteCookie(session);
       storage?.removeItem(AUTH_ATTEMPT_KEY);
       return { ok: true, session };
     }
@@ -83,5 +95,5 @@ async function authenticate(password) {
   return { ok: false, locked: Boolean(next.lockedUntil), retryAt: next.lockedUntil || 0 };
 }
 function authLogout() {
-  try { window.sessionStorage?.removeItem(AUTH_SESSION_KEY); } catch {}
+  try { authClearCookie(); } catch {}
 }
