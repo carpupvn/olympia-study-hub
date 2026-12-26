@@ -35,7 +35,7 @@ function logo() {
 const NAV = [
   ['home','Tổng quan','home'],['flash','Flashcard','cards'],['library','Thư viện','book'],
   ['mock','Thi thử','trophy'],['timer','Đồng hồ','clock'],['results','Đánh giá','chart'],
-  ['study','Tư liệu để học','layers']
+  ['study','Tư liệu để học','layers'],['rounds','Luyện theo vòng','target'],['profile','Trang cá nhân','people'],['stats','Thống kê','chart'],['history','Lịch sử','clock'],['settings','Cài đặt','palette'],['login','Đăng nhập','people']
 ];
 const ROUNDS = [
   {name:'Khởi động',time:20,points:10,desc:'Làm nóng với kiến thức nền.'},
@@ -75,30 +75,35 @@ function navItem(n) {
 }
 function renderShell(content) {
   const enter=page!==lastRenderedPage;lastRenderedPage=page;
+  const navigation=visibleNavigation(),authenticated=isAuthenticated();
   const current=NAV.find(n=>n[0]===(page==='practice'?'library':page))||NAV[0];
   const total=SUBJECTS.reduce((n,s)=>n+bankCount(s.id),0);
-  const pct=Math.min(100,Math.round(known.size/total*100));
+  const mode=themeMode(),account=authenticated?'Học viên':'Đăng nhập';
   $('#app').innerHTML='<div class="shell"><aside class="sidebar"><button class="brand" data-go="home">'+logo()+
     '<span class="brand-name">Olympia<span class="brand-sub">STUDY HUB</span></span></button>'+
-    '<div class="nav-label">Không gian học</div><nav class="nav-list" aria-label="Điều hướng chính">'+NAV.map(navItem).join('')+'</nav>'+
-    '<div class="side-progress"><div class="mini-title">'+icon('target')+' Tiến độ thẻ</div><p>'+known.size+' / '+total+' thẻ đã thuộc</p><div class="track"><span style="width:'+pct+'%"></span></div></div></aside>'+
+    '<div class="nav-label">'+(authenticated?'Không gian học':'Chế độ khách')+'</div><nav class="nav-list" aria-label="Điều hướng chính">'+navigation.map(navItem).join('')+'</nav>'+
+    (authenticated?'<div class="side-progress"><div class="mini-title">'+icon('target')+' Tiến độ thẻ</div><p>'+known.size+' / '+total+' thẻ đã thuộc</p><div class="track"><span style="width:'+Math.min(100,Math.round(known.size/Math.max(1,total)*100))+'%"></span></div></div>':'')+'</aside>'+
     '<div class="workspace"><header class="topbar"><div class="crumb">Không gian học tập '+icon('chevron')+' <strong>'+current[1]+'</strong></div>'+
     '<button class="mobile-brand" data-go="home">'+logo()+'<span>Olympia Hub</span></button>'+
-    '<div class="top-right"><span class="local-badge"><i class="live-dot"></i> Lưu trên thiết bị</span><span class="avatar" aria-label="Hồ sơ học tập">O</span>'+
+    '<div class="top-right"><span class="local-badge"><i class="live-dot"></i> '+(authenticated?'Phiên cá nhân':'Thi thử khách')+'</span>'+
+    '<button class="theme-control" data-action="theme-cycle" aria-label="Đổi giao diện, hiện tại '+themeModeLabel(mode)+'" title="Giao diện: '+themeModeLabel(mode)+'">'+icon('palette')+' '+themeModeLabel(mode)+'</button>'+
+    '<button class="account-link" data-go="'+(authenticated?'profile':'login')+'">'+(authenticated?'<span class="avatar" aria-hidden="true">O</span><span class="account-name">'+escapeHTML(account)+'</span>':'Đăng nhập')+'</button>'+
     '<button class="mobile-menu" data-action="menu" aria-label="Mở menu" aria-expanded="'+mobileOpen+'">'+icon('menu')+'</button></div></header>'+
-    (mobileOpen?'<div class="mobile-dropdown"><nav class="nav-list">'+NAV.map(navItem).join('')+'</nav></div>':'')+
+    (mobileOpen?'<div class="mobile-dropdown"><nav class="nav-list">'+navigation.map(navItem).join('')+'</nav></div>':'')+
     '<main class="content '+(enter?'page-enter':'')+'" id="main-content">'+content+'</main></div>'+
-    '<nav class="bottom-nav" aria-label="Điều hướng nhanh">'+NAV.slice(0,5).map(n=>'<button class="'+(page===n[0]||(page==='practice'&&n[0]==='library')?'active':'')+'" data-go="'+n[0]+'">'+icon(n[2])+n[1]+'</button>').join('')+'</nav></div>';
+    '<nav class="bottom-nav" aria-label="Điều hướng nhanh">'+navigation.slice(0,5).map(n=>'<button class="'+(page===n[0]||(page==='practice'&&n[0]==='library')?'active':'')+'" data-go="'+n[0]+'">'+icon(n[2])+n[1]+'</button>').join('')+'</nav></div>';
 }
 function go(next) {
   if(!NAV.some(n=>n[0]===next) && next!=='practice') next='home';
+  next=guardRoute(next);
   mobileOpen=false;
   if(location.hash.slice(1)!==next){location.hash=next;return;}
   page=next;render();preparePage();window.scrollTo(0,0);
 }
 function onRoute() {
-  const next=location.hash.slice(1);
-  page=NAV.some(n=>n[0]===next)||next==='practice'?next:'home';
+  const requested=NAV.some(n=>n[0]===location.hash.slice(1))||location.hash.slice(1)==='practice'?location.hash.slice(1):'home';
+  page=guardRoute(requested);
+  if(page!==requested)location.hash=page;
   mobileOpen=false;render();preparePage();window.scrollTo(0,0);
 }
 function preparePage(){
@@ -121,6 +126,13 @@ function tile(s) {return '<span class="tile-icon '+s.color+'">'+icon(s.icon)+'</
 function heading(title, text) {return '<div class="page-heading"><h1>'+title+'</h1><p>'+text+'</p></div>';}
 function sectionHead(kicker,title,desc) {
   return '<div class="section-head"><div><div class="section-kicker">'+kicker+'</div><h2>'+title+'</h2><p>'+desc+'</p></div></div>';
+}
+function guestHome() {
+  return heading('Thi thử Olympia','Bạn đang ở chế độ khách. Bắt đầu một lượt mô phỏng hoặc đăng nhập để mở hồ sơ và lưu tiến độ.')+
+    '<section class="panel guest-panel"><span class="tag gold">'+icon('trophy')+' Thi thử (Khách)</span>'+
+    '<h2>Vào phòng thi mô phỏng</h2><p class="muted">Lượt khách không lưu kết quả sau khi đóng trang.</p>'+
+    '<div class="actions"><button class="btn btn-primary" data-go="mock">'+icon('play')+' Bắt đầu thi thử</button>'+
+    '<button class="btn btn-ghost" data-go="login">Đăng nhập</button></div></section>';
 }
 function dashboard() {
   const quick=[['flash','cards','mint','Thẻ ghi nhớ','Lật thẻ và tự đánh giá'],['study','layers','blue','Tư liệu để học','Hiểu ý chính và liên hệ giữa các môn'],['timer','clock','orange','Đồng hồ tập trung','Hẹn giờ cho phiên học']];
@@ -236,12 +248,16 @@ function studyCards(){
   }).join(''):'<div class="empty">Chưa tìm thấy tư liệu phù hợp.</div>';
 }
 function studyPage(){
-  return heading('Tư liệu để học','Đọc ý chính, thử suy luận và nối kiến thức giữa các môn.')+
+  const quick=studyView==='quick';
+  return heading('Tư liệu để học','Ghi nhớ bằng từ khóa ngắn, tự kiểm tra và mở bài đọc chi tiết khi cần.')+
+    '<div class="study-view-tabs segmented" aria-label="Kiểu tư liệu">'+
+      [['quick','Kiến thức nhìn nhanh'],['deep','Đọc chi tiết']].map(([id,label])=>'<button data-action="study-view" data-id="'+id+'" aria-pressed="'+(studyView===id)+'" class="'+(studyView===id?'active':'')+'">'+label+'</button>').join('')+'</div>'+
     '<div class="toolbar"><label class="field">Môn học<select id="study-subject">'+selectSubjects(studySubject)+'</select></label>'+
     '<label class="field">Tìm tư liệu<input id="study-search" type="search" placeholder="Ví dụ: dân số, khí hậu" value="'+escapeHTML(studySearch)+'"></label></div>'+
-    '<p class="muted" id="study-count">'+studyMatches().length+' tư liệu</p><div class="study-notes-grid" id="study-cards">'+studyCards()+'</div>';
+    (quick?quickToolbar():'')+
+    '<p class="muted" id="study-count">'+(quick?quickCountText():studyMatches().length+' tư liệu')+'</p>'+
+    '<div class="'+(quick?'quick-notes-grid':'study-notes-grid')+'" id="study-cards">'+(quick?quickCards():studyCards())+'</div>';
 }
-
 const PUZZLES = [
   {word:'Hà Nội',aliases:['ha noi'], clues:[
     ['Ai ban Chiếu dời đô năm 1010?','Lý Thái Tổ',['Lý Thánh Tông','Trần Thái Tông','Đinh Tiên Hoàng']],
@@ -384,17 +400,17 @@ function finishSession() {
   const record={date:new Date().toISOString(),mode:session.mode,score:session.score,
     correct:session.answers.filter(a=>a.correct).length,total:session.answers.length,answers:session.answers};
   if(session.mode==='mock')record.rank=1+session.opponents.filter(s=>s>session.score).length;
-  historyLog.unshift(record);historyLog=historyLog.slice(0,30);writeStore('history',historyLog);
+  if(isAuthenticated()){historyLog.unshift(record);historyLog=historyLog.slice(0,30);writeStore('history',historyLog);}
   render();window.scrollTo(0,0);
 }
 function sessionSummary() {
-  const correct=session.answers.filter(a=>a.correct).length;
+  const correct=session.answers.filter(a=>a.correct).length,authenticated=isAuthenticated();
   return heading('Kết quả phiên luyện','Xem lại đáp án và những phần cần ôn thêm.')+
     '<div class="stat-grid"><div class="stat-card"><span class="subtle">Điểm</span><b>'+session.score+'</b></div>'+
     '<div class="stat-card"><span class="subtle">Trả lời đúng</span><b>'+correct+'/'+session.answers.length+'</b></div>'+
     '<div class="stat-card"><span class="subtle">'+(session.mode==='mock'?'Xếp hạng':'Chính xác')+'</span><b>'+
     (session.mode==='mock'?'#'+(1+session.opponents.filter(s=>s>session.score).length):Math.round(correct/Math.max(1,session.answers.length)*100)+'%')+'</b></div></div>'+
-    '<div class="actions"><button class="btn btn-primary" data-go="results">Mở đánh giá</button><button class="btn btn-ghost" data-action="review-last">Ôn câu sai</button>'+
+    '<div class="actions">'+(authenticated?'<button class="btn btn-primary" data-go="stats">Mở thống kê</button><button class="btn btn-ghost" data-action="review-last">Ôn câu sai</button>':'<span class="muted">Kết quả này chỉ hiển thị trong lượt hiện tại.</span><button class="btn btn-ghost" data-go="login">Đăng nhập</button>')+
     '<button class="btn btn-ghost" data-action="new-session">Phiên mới</button></div>'+
     '<section class="section"><h2>Chi tiết đáp án</h2>'+answerList(session.answers)+'</section>';
 }
@@ -438,22 +454,61 @@ function resultsPage() {
     '<div class="actions" style="margin-top:16px"><button class="btn btn-primary" data-go="mock">'+icon('trophy')+' Vào thi thử</button>'+
     '<button class="btn btn-ghost" data-go="library">Mở thư viện</button></div></section>';
 }
+function loginPage() {
+  return heading('Đăng nhập','Đăng nhập để lưu kết quả và mở các công cụ học tập cá nhân.')+
+    '<section class="panel login-panel"><form id="login-form" class="stack">'+
+    '<label class="field">Mật khẩu<input name="password" type="password" autocomplete="current-password" required></label>'+
+    '<p class="muted" id="login-status" role="status" aria-live="polite">Phiên đăng nhập tự hết hạn sau 8 giờ.</p>'+
+    '<button class="btn btn-primary" type="submit">Đăng nhập</button></form></section>';
+}
+function profilePage() {
+  const joined=readStore('joined-at',null)||new Date().toISOString();
+  if(!readStore('joined-at',null))writeStore('joined-at',joined);
+  const total=historyLog.reduce((n,r)=>n+r.total,0),correct=historyLog.reduce((n,r)=>n+r.correct,0);
+  return heading('Trang cá nhân','Hồ sơ và tiến độ được lưu trên trình duyệt hiện tại.')+
+    '<section class="panel profile-card"><span class="avatar profile-avatar" aria-hidden="true">O</span><div><h2>Học viên</h2><p class="muted">Tham gia từ '+new Date(joined).toLocaleDateString('vi-VN')+'</p></div></section>'+
+    '<div class="stat-grid"><div class="stat-card"><span class="subtle">Phiên đã lưu</span><b>'+historyLog.length+'</b></div><div class="stat-card"><span class="subtle">Câu đã làm</span><b>'+total+'</b></div><div class="stat-card"><span class="subtle">Tỷ lệ đúng</span><b>'+(total?Math.round(correct/total*100)+'%':'—')+'</b></div></div>'+
+    '<div class="actions"><button class="btn btn-primary" data-go="stats">Thống kê tiến độ</button><button class="btn btn-ghost" data-go="history">Lịch sử làm bài</button><button class="btn btn-ghost" data-go="settings">Cài đặt</button><button class="btn btn-ghost" data-action="logout">Đăng xuất</button></div>';
+}
+function historyPage() {
+  return heading('Lịch sử làm bài','Các phiên đã lưu trên thiết bị này.')+
+    (historyLog.length?'<div class="result-list">'+historyLog.map(r=>'<details class="result-item"><summary><strong>'+(r.mode==='mock'?'Thi thử':r.mode==='review'?'Ôn câu sai':'Trắc nghiệm')+'</strong> · '+new Date(r.date).toLocaleDateString('vi-VN')+' · '+r.correct+'/'+r.total+' đúng'+(r.rank?' · Hạng #'+r.rank:'')+'</summary>'+answerList(r.answers)+'</details>').join('')+'</div>':'<div class="panel empty">Chưa có phiên hoàn thành được lưu.</div>')+
+    '<div class="actions"><button class="btn btn-primary" data-go="mock">Vào thi thử</button><button class="btn btn-ghost" data-go="stats">Mở thống kê</button></div>';
+}
+function settingsPage() {
+  return heading('Cài đặt','Tùy chỉnh giao diện và dữ liệu học trên thiết bị này.')+
+    '<section class="panel settings-panel"><label class="field">Giao diện<select id="theme-setting">'+
+    ['auto','light','dark'].map(mode=>'<option value="'+mode+'" '+(themeMode()===mode?'selected':'')+'>'+themeModeLabel(mode)+'</option>').join('')+
+    '</select></label><label class="setting-toggle"><input id="voice-setting" type="checkbox" '+(readStore('voiceEnabled',true)?'checked':'')+'> Đọc câu hỏi thành tiếng khi nhấn nút đọc</label>'+
+    '<button class="btn btn-ghost" data-action="reset-data">Xóa tiến độ và lịch sử đã lưu</button>'+
+    '<p class="muted">Dữ liệu học tập nằm trong bộ nhớ trình duyệt. Xóa dữ liệu trình duyệt cũng xóa tiến độ này.</p></section>'+
+    '<section class="panel"><h2>Giới hạn xác thực</h2><p class="muted">Đây là trang tĩnh; đăng nhập chỉ phân quyền giao diện phía trình duyệt và không bảo vệ dữ liệu nhạy cảm.</p></section>';
+}
 function render() {
   let content;
   switch(page) {
+    case 'login': content=loginPage();break;
+    case 'profile': content=profilePage();break;
+    case 'stats': case 'results': content=resultsPage();break;
+    case 'history': content=historyPage();break;
+    case 'settings': content=settingsPage();break;
     case 'flash': content=flashPage();break;
     case 'library': content=libraryPage();break;
     case 'mock': content=quizPage('mock');break;
     case 'practice': content=quizPage('practice');break;
     case 'timer': content=timerPage();break;
-    case 'results': content=resultsPage();break;
     case 'study': content=studyPage();break;
-    default: content=dashboard();
+    case 'rounds': content=roundDrillPage();break;
+    default: content=isAuthenticated()?dashboard():guestHome();
   }
   renderShell(content);
   updateClocks();
+  if(window.__olympia?.check)window.__olympia.check();
 }
 function updateClocks() {
+  const authorizedRoute=guardRoute(page);
+  if(authorizedRoute!==page){page=authorizedRoute;if(location.hash.slice(1)!==page)location.hash=page;render();return;}
+  tickDrill();
   if(timerState.running) {
     timerState.remaining=Math.max(0,Math.ceil((timerState.deadline-Date.now())/1000));
     if(timerState.remaining===0) {
@@ -499,8 +554,17 @@ document.addEventListener('click',e=>{
     else answerQuestion(Number(el.dataset.choice));
     return;
   }
+  if(handleQuickAction(el))return;
+  if(handleDrillAction(el))return;
   switch(el.dataset.action) {
     case 'menu': mobileOpen=!mobileOpen;render();break;
+    case 'theme-cycle': cycleThemeMode();render();break;
+    case 'logout': authLogout();session=null;drillState=null;go('mock');toast('Đã đăng xuất.');break;
+    case 'reset-data': {
+      if(!window.confirm('Xóa toàn bộ tiến độ, kết quả và lịch sử đã lưu trên thiết bị này?'))break;
+      ['olympia-v1-known','olympia-v1-history','olympia-v1-drill-results','olympia-v1-joined-at'].forEach(key=>localStorage.removeItem(key));
+      known=new Set();historyLog=[];drillState=null;render();toast('Đã xóa dữ liệu học tập.');break;
+    }
     case 'flip': setFlashFace();break;
     case 'shuffle': resetFlash();flashOrder=shuffle(flashOrder);render();break;
     case 'prev': if(flashIndex>0){flashIndex--;flipped=false;render();}break;
@@ -545,7 +609,10 @@ document.addEventListener('click',e=>{
 document.addEventListener('change',e=>{
   if(e.target.id==='flash-subject'){subjectFilter=e.target.value;resetFlash();render();preparePage();}
   if(e.target.id==='library-subject'){librarySubject=e.target.value;searchTerm='';libraryLimit=30;render();preparePage();}
-  if(e.target.id==='study-subject'){studySubject=e.target.value;render();}
+  if(e.target.id==='study-subject'){studySubject=e.target.value;quickLimit=18;if(studySubject==='news')studyView='deep';render();}
+  if(e.target.id==='drill-subject'){drillSubject=e.target.value;render();}
+  if(e.target.id==='theme-setting'){setThemeMode(e.target.value);render();}
+  if(e.target.id==='voice-setting'){writeStore('voiceEnabled',e.target.checked);}
 });
 document.addEventListener('input',e=>{
   if(e.target.id==='library-search') {
@@ -555,14 +622,29 @@ document.addEventListener('input',e=>{
     $('#match-count').textContent=matches.length+' kết quả';
   }
   if(e.target.id==='study-search'){
-    studySearch=e.target.value;
-    $('#study-cards').innerHTML=studyCards();
-    $('#study-count').textContent=studyMatches().length+' tư liệu';
+    studySearch=e.target.value;quickLimit=18;
+    if(studyView==='quick')refreshQuick();
+    else {
+      $('#study-cards').innerHTML=studyCards();
+      $('#study-count').textContent=studyMatches().length+' tư liệu';
+    }
   }
 });
-document.addEventListener('submit',e=>{
+document.addEventListener('submit',async e=>{
+  if(handleDrillSubmit(e))return;
+  if(e.target.id==='login-form'){
+    e.preventDefault();const form=e.target,status=form.querySelector('#login-status'),button=form.querySelector('button[type=submit]');
+    const values=new FormData(form);button.disabled=true;status.textContent='Đang kiểm tra thông tin đăng nhập…';
+    const result=await authenticate(values.get('password'));button.disabled=false;
+    if(result.ok){if(!readStore('joined-at',null))writeStore('joined-at',new Date().toISOString());go('profile');toast('Đã đăng nhập.');}
+    else if(result.unavailable)status.textContent='Hãy mở trang qua HTTPS hoặc localhost để bật xác thực trình duyệt.';
+    else if(result.locked)status.textContent='Đã khóa thử đăng nhập trong 5 phút.';
+    else status.textContent='Sai tài khoản hoặc mật khẩu.';
+    return;
+  }
   if(e.target.id==='mock-form') {
     e.preventDefault();const form=new FormData(e.target),name=form.get('player')||'',pack=form.get('pack')||'0';
+    if(pack==='random'&&!isAuthenticated()){toast('Hãy đăng nhập để dùng ngân hàng đầy đủ.');return;}
     if(pack==='random')ensureBank('all').then(()=>createMock(name,pack)).catch(()=>toast('Chưa tải được ngân hàng.'));
     else createMock(name,pack);
   }
@@ -578,6 +660,12 @@ document.addEventListener('submit',e=>{
     if(session.guessCorrect)session.score+=40;
     render();toast(session.guessCorrect?'Đúng từ khóa! +40 điểm.':'Chưa đúng từ khóa.');
   }
+});
+document.addEventListener('keydown',e=>{
+  if(!['1','2','3','4'].includes(e.key)||!session||session.phase!=='question'||!['mock','practice'].includes(page))return;
+  if(e.target.closest('input,textarea,select,button,[contenteditable="true"]'))return;
+  const choice=document.querySelector('[data-choice="'+(Number(e.key)-1)+'"]');
+  if(choice&&!choice.disabled)choice.click();
 });
 window.addEventListener('hashchange',onRoute);
 resetFlash();

@@ -1,0 +1,13 @@
+.page-enter { animation: page-enter .28s ease-out both; }
+@keyframes page-enter { from { opacity:0; transform:translateY(7px); } to { opacity:1; transform:translateY(0); } }
+button:active:not(:disabled) { transform:scale(.98); }
+.option.wrong { animation: answer-shake .28s ease-in-out; }
+@keyframes answer-shake { 25% { transform:translateX(-3px); } 75% { transform:translateX(3px); } }
+.timer-pill.urgent,.drill-clock.urgent { animation: clock-pulse .85s ease-in-out infinite alternate; }
+@keyframes clock-pulse { to { box-shadow:0 0 0 4px #ef444433; } }
+.loading-skeleton { min-height:90px; border-radius:14px; background:linear-gradient(90deg,#e2e8f0 25%,#f8fafc 40%,#e2e8f0 60%); background-size:200% 100%; animation:skeleton-shimmer 1.2s linear infinite; }
+@keyframes skeleton-shimmer { to { background-position:-200% 0; } }
+:root[data-theme="dark"] .loading-skeleton { background:linear-gradient(90deg,#1e293b 25%,#334155 40%,#1e293b 60%); background-size:200% 100%; }
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation-duration:.01ms!important; animation-iteration-count:1!important; scroll-behavior:auto!important; transition-duration:.01ms!important; }
+}

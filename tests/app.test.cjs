@@ -7,11 +7,13 @@ const root=path.resolve(__dirname,'..');
 function environment() {
   const app={innerHTML:''};
   const storage=new Map();
-  const document={querySelector:s=>s==='#app'?app:null,addEventListener(){},querySelectorAll(){return [];}};
-  const context=vm.createContext({document,location:{hash:''},window:{addEventListener(){},scrollTo(){},confirm(){return true;}},
+  const sessionStorage=new Map([['olympia_session',JSON.stringify({issuedAt:Date.now(),expiresAt:Date.now()+8*60*60*1000,token:'a'.repeat(64)})]]);
+  const rootElement={style:{},setAttribute(){},removeAttribute(){}};
+  const document={documentElement:rootElement,querySelector:s=>s==='#app'?app:null,addEventListener(){},querySelectorAll(){return [];}};
+  const context=vm.createContext({document,location:{hash:''},window:{sessionStorage:{getItem:k=>sessionStorage.get(k)??null,setItem:(k,v)=>sessionStorage.set(k,v),removeItem:k=>sessionStorage.delete(k)},matchMedia(){return {matches:false,addEventListener(){}}},addEventListener(){},scrollTo(){},confirm(){return true;}},
     localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},
     setInterval(){},setTimeout(){},clearTimeout(){},console,Date,Math});
-  for(const f of ['data.js','notes.js','bank-index.js','bank-loader.js','study-notes.js','study-notes-extra.js','forecast.js','app.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),context,{filename:f});
+  for(const f of ['config/auth.config.js','js/auth.js','js/guard.js','js/theme.js','data.js','notes.js','bank-index.js','bank-loader.js','study-notes.js','study-notes-extra.js','quick-notes.js','quick-study.js','round-data.js','round-practice.js','forecast.js','app.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),context,{filename:f});
   return {run:code=>vm.runInContext(code,context),app,storage};
 }
 test('question bank has valid unique questions and notes',()=>{
